@@ -18,7 +18,7 @@
     {
       "name": "build-design-brain",
       "source": "./plugins/build-design-brain",
-      "description": "Build a design brain for your product. A course taught by Dawn, your mentor in Claude Code."
+      "description": "Build a design brain for your product. Set up the folder that holds your product's design, so Claude Code designs new sections in Figma from your components and rules without being briefed. A course taught by Dawn, your mentor in Claude Code."
     }
   ]
 }

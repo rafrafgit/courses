@@ -1,15 +1,15 @@
 {
   "name": "build-design-brain",
   "displayName": "Build a design brain for your product",
-  "version": "2.0.0",
-  "description": "Build a design brain for your product. A course taught by Dawn, your mentor in Claude Code.",
+  "version": "5.0.0",
+  "description": "Build a design brain for your product. Set up the folder that holds your product's design, so Claude Code designs new sections in Figma from your components and rules without being briefed. A course taught by Dawn, your mentor in Claude Code.",
   "author": {
     "name": "Martin"
   },
   "dependencies": [
     {
       "name": "dawn",
-      "version": ">=1.1.0 <2.0.0"
+      "version": ">=1.2.0 <2.0.0"
     }
   ]
 }

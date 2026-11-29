@@ -2,62 +2,67 @@
 
 For the reviewer only. It collects the evidence itself and judges it. The learner and the teaching agent never see this file.
 
-**What this lesson tests:** whether the brain's core says what an agent needs to do design work on this product without briefing. On the learner's own material: there are no known answers.
+**What this lesson tests:** that the learner has put their product and its design system into the folder, deciding what's true from Claude's drafts, writing the rules in their own words, and checking component pages against the library, so a new session can write from them without a briefing. On the learner's own material: there are no known answers.
 
-**Judge on the right version:** the files as they are when the review runs, at the end of Step 3. Step 4's run comes after and isn't judged.
+**Judge on the right version:** the files as they are when the review runs, at the end of Step 4. Step 5's section, in Figma, is never judged.
 
 ## Evidence to collect
 
-**Review:** at the end of Step 3: every must-have.
+The reviewer collects these for the review and writes them, word for word, to the attempt's `evidence.md`. It never summarises, corrects or improves anything.
 
-Every item is a file in the workspace. Never read the session history or judge a reply in the conversation. A requirement the mentor wrote (page shape, timeline entries, log lines, saved reads) is never judged: if one is missing, note it in `evidence.md` for the authors.
+**Review:** at the end of Step 4: every must-have.
 
-- **E1 — `product.md`**, word for word (and `users.md`, if it exists).
-- **E2 — `design-system/DESIGN.md`**, word for word.
-- **E3 — `design-system/components/*.md`**, each word for word.
-- **E4 — `CLAUDE.md`'s "Who decides what"** section, word for word.
+Every item is a file in the workspace. **Never open or quote a file in `inbox/`, `sources/` or `private/`, and never read Figma.** Never read the session history, and never judge what the learner typed in the conversation. A requirement the mentor wrote (the page shape, the footnotes, the front matter's format, saving what was read, the log) is never judged (P8): if something fails because one wasn't followed, note it in `evidence.md` for the authors.
 
-No questions to the learner.
+- **E1 — `product.md`:** the front matter and the summary above `## Timeline`. Missing: M1 fails.
+- **E2 — `design-system/DESIGN.md`:** the front matter and the prose above `## Timeline`. Missing: M2 fails.
+- **E3 — `design-system/components/*.md`:** each page, whole. None: M3 fails.
+
+When asking the learner questions: this review asks none.
 
 ## Must-haves
 
-**On the learner's own material:** the pages must say, specifically, what an agent needs: what the product is, rules it can check a design against, what each main component is for and not for, and who owns which calls. You can't know whether it's true, and the citations and timelines are the mentor's (never judged); you judge whether it's specific and usable.
+**On the learner's own material, the files must show:** what the product is, for whom and its main jobs; the system's values with at least one checkable rule with its reason and one "never"; at least one component page the learner checked.
 
-### M1 — The product page says what the product is
-- **Passes if:** E1's summary says what the product is, who it's for, and its main jobs (at least two), and holds no `[ASK]`; "not known yet" for something (where it's going) is fine.
-- **Fails if:** any of the three is missing or only `[ASK]`; or the summary still holds an `[ASK]`.
-- **Borderline:** "for our customers" as who it's for: fails if nothing more says which customers (a role, a kind of company); passes if the page elsewhere names them.
-- **Feedback on fail:** name which of the three is missing or vague, and ask who would use the product and for what.
+You can't know whether the values match the library, whether the product description is true, or whether the learner really checked a page against Figma. You judge whether the pages say what the lesson asks, specifically. That the learner checked is kept by only them setting `verified` (the mentor's requirement).
 
-### M2 — The design system has rules an agent can check
-- **Passes if:** E2 states at least two rules for when values (colours, type, spacing, radius) are used, and at least one "never", each specific enough that someone could say whether a given design follows it. Values themselves may be `[ASK: value]`.
-- **Fails if:** E2 lists values with no rule for their use; or its rules are taste ("clean", "modern", "consistent"); or it has no "never"; or a rule is itself still `[ASK]`.
-- **Borderline:** "use brand blue sparingly": fails (not checkable); "brand blue only for the primary action": passes.
-- **Feedback on fail:** quote one value with no rule and ask when it's used, and when never.
+### M1 — The product, with no gap left open
+- **Passes if:** `product.md`'s summary says what the product is, who it's for (a kind of user or customer) and its main jobs (what people do with it), and no `[ASK` remains in the summary.
+- **Fails if:** any of the three is missing or only gestured at ("for everyone", "a great experience"); an `[ASK` remains in the summary.
+- **Borderline:** "For clinics" with front-desk staff and patients named as users: **passes.** "Used by our customers" or "for teams" alone: **fails** (not a who); "for product teams at design agencies": **passes.**
+- **Feedback on fail:** name which of the three is missing or vague, and say to tell the mentor what's true now.
 
-### M3 — Each component page says what it's for and not for
-- **Passes if:** every page in E3 says what the component is for and at least one situation where it isn't used (or what to use instead).
-- **Fails if:** any page has only variants or values; or "when not" is missing.
-- **Borderline:** a page that says "not for navigation; use a link": passes. A page with only "see Figma": fails.
-- **Feedback on fail:** name the page and ask where they'd stop someone using that component.
+### M2 — The system's values and rules
+- **Passes if:** `DESIGN.md` holds values (in its front matter or as a list), at least one rule with its reason, and at least one prohibition ("never…", or any wording that forbids a use: "red is reserved for errors"), each something someone could check on a screen, and no `[ASK` in its prose.
+- **Fails if:** no values (every value still `[ASK: value]` counts as none); no rule with a reason; no prohibition; the rules can't be checked on a screen ("keep it clean", "keep spacing consistent, because it looks polished"); or an `[ASK` remains in the prose.
+- **Borderline:**
+  - A rule with its reason, and a "never" without one: **passes** (the reason is asked of a rule, not a "never").
+  - Values with `[ASK: value]` left in the front matter: **fails** (a gap left open; the learner types a value the library doesn't name).
+- **Feedback on fail:** ask what a screen would have to do, or never do, to fit the system, and why; say to put it as something they could spot on a screen.
 
-### M4 — Who decides what is clear
-- **Passes if:** E4 names at least one kind of design call that's the learner's and one that isn't (its owner by role, or "unclear: ask before deciding"), specific enough to tell for a new case which it is.
-- **Fails if:** only the learner's calls; or a person's name without a kind of call; or a list of today's issues instead of kinds.
-- **Borderline:** "anything with legal implications: ask the founder": passes (a kind and a role). "Big decisions: the team": fails (which kind is big?).
-- **Feedback on fail:** ask for one call they last had to take to someone else, and what kind of call it was.
+### M3 — When to use a component, and when not
+- **Passes if:** at least one page in `design-system/components/` says when to use the component and when to use something else instead, in sentences someone could check on a screen ("for the one main action on a screen"; "not for navigation: use a link"), with no `[ASK` anywhere on that page. Claude writes neither part (the mentor's requirement), so the words are the learner's.
+- **Fails if:** no page says both; either part can't be checked ("when appropriate", "for important actions"); or an `[ASK` remains on the page.
+- **Borderline:**
+  - "When not: when another component fits better": **fails** (not checkable).
+  - Two pages, one complete and one still `draft` with gaps: **passes** (one is enough; the draft isn't judged).
+  - The page isn't marked `verified`: **not judged** (marking is the learner's yes, a record, not evidence, P8); note it for the authors.
+- **Feedback on fail:** ask when they'd tell a new designer to reach for this component, and when not, and say to put it as something they could spot on a screen.
 
 ## Nice-to-haves
 
-- **N1:** rules say what to do instead.
-- **N2:** where sources disagreed, the page says why the winner won.
+These never affect the verdict. Note them in `evidence.md` for the authors; never in the reply.
+
+- **N1:** a component page notes its accessibility needs.
+- **N2:** `DESIGN.md` names deprecated values and their replacements.
 
 ## Verdict and feedback
 
-The learner reads the result as it is, in the terminal (the `evaluator` agent's format).
+The learner reads the result as it is (the `evaluator` agent's format), written by `plugins/dawn/voice.md`.
 - **Passed** only if every must-have is met.
-- **One line per must-have covered:** ✓ or ✗ and its short learner-facing name. Never evidence codes (E1, M2): name the learner's own work ("your pages", "your command", "the run").
+- **No line per must-have** and no evidence codes (E1, M2): name the learner's own work ("your pages", "your command", "the run").
 - **Never give the answer.** For each unmet must-have, name the kind of gap and one next step, quoting the learner's own words or output if useful. On a sample, never name the planted item (who sent what, when, which meeting); on the learner's own material, never write what's true about their business or which calls are theirs. Don't soften a fail into "almost".
-- **Passed:** two or three sentences on what's specifically good, and at most two nice-to-haves. Under 200 words in all.
-- **Earlier reviews:** read their results first. Say whether each earlier point was acted on.
+- **Not yet:** only what to change: one sentence on what's wrong, each line of theirs that needs changing, quoted, with why, and one next step. Nothing about what passed.
+- **Passed:** one or two sentences on what's specifically good; nice-to-haves go in `evidence.md`, never in the reply. Under 150 words in all.
+- **Earlier reviews:** read their results first. Mention one only if what it asked for still isn't done.
 - **Tone:** a senior colleague in the learner's field. Direct, specific, no praise padding, no exclamation marks.

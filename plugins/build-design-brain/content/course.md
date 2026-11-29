@@ -1,108 +1,201 @@
 # Build a design brain for your product.
 
-**For:** an in-house UX, UI or product designer at a company of about 10–250 people, often the only designer or one of a few, working on a product that already exists (components in place, documentation outdated or thin, little time), who uses AI and Figma (or a similar tool) but doesn't code, with an AI plan their employer approves.
+*Set up the folder that holds your product's design, so Claude Code designs new sections in Figma from your components and rules without being briefed.*
 
-**Outcome:** Today an in-house designer briefs the AI on their product every time: pastes guidelines, screenshots and context into a chat, and still gets work that invents colours and components (W1: designers name "lack of product/brand context" among their challenges with AI; W3: "token slop"). After this course they can **hand design work to Claude Code without briefing it on their product's design system, its key flows and the decisions behind them, and keep that knowledge current, the way builders of design-system memories and company brains do** (`patterns/design-brain.md`, `patterns/company-brain.md`):
-- **the agent drafts the brain from what they already have:** the product's docs or their own words, the library through Figma's connector or exports; it marks every gap; they correct and approve, and settle where old guidelines, Figma and the shipped product disagree;
-- **the brain holds the why for what matters most:** a key flow, the decision behind it with who made it, and what research found, anonymised;
-- **design work they do again is one command,** done from the brain, and each correction goes where it lasts.
+**Builds on:** none. It starts in a new folder, one per product (a design brain is for a product, not the business's company brain: #111).
 
-They decide what's true about the product, what the design system's rules are, which calls are theirs and which belong to someone else, what research may come in and how it's anonymised, which version wins when sources disagree, and each correction. The agent reads, drafts, files, cites, links and checks.
+**For:** an in-house UX, UI or product designer at a company of about 10–250 people, often the only designer or one of a few, working on a product that already exists (components in place, documentation outdated or thin, little time), who works in Figma with a Full seat on a Professional plan or above, uses AI but doesn't code, with a Claude plan their employer approves.
 
-**The proof:** a design brain in a folder named after the product: `product.md`, `design-system/DESIGN.md` and component pages drafted from their library and corrected by them; a key flow with its decision and findings; a command for design work they do again, with a correction filed where it lasts; and the final task, a design change taken from arrival to finished work without help.
+**Length:** two lessons. `input.md` allows at most 3; the promise needs two (`design-notes.md`). Not in a program, so no final task (P9). "About 2 hours" is Martin's intent; no lesson has been timed, and none shows a time (P4).
 
-**Own material in lessons:** yes. The product the designer works on, with their employer's OK (`input.md`: the course needs one; there's no public-product fallback).
+**Outcome:** Today an in-house designer can't put AI's "more powerful features (e.g., designing an app from scratch)" to work on a product that already exists (FW4); when they try, the AI "starts to drift and hallucinate its own styles" or uses "hardcoded hex colors, arbitrary font sizes, raw spacing values" (FW3), because it doesn't know their system (W1, W3).
+
+After this course, **a new section of a screen they're working on is one line to Claude:** Claude designs it in Figma, in a copy of their frame, from their own library's components and its variables or styles; reads it back and checks it against their design system's pages; and tells them what didn't match. They review it in Figma. It works because **the design system lives in a folder Claude reads first,** the way builders of design-system memories and company brains do (`patterns/design-brain.md`, `patterns/company-brain.md`):
+- **Claude drafts it from what the designer already has:** the library through Figma's server, old guidelines, their own words; it marks every gap, and the designer corrects it and settles where old guidelines and the library disagree;
+- **the rules are written down,** the system's values with their why and "never"s, and a page for each component their sections use most, each checked against the library;
+- **each correction goes where it lasts,** so the next section gets it right.
+
+They decide what's true about the product and its system, its rules, which version wins, what a good section must get right, and each correction; they approve every change before Claude writes it, and review the result in Figma. Claude reads, drafts, plans, writes to a copy, checks and reports.
+
+**The proof:**
+- the folder, named after the product: `product.md`, `design-system/DESIGN.md` and verified component pages, drafted from their library and corrected by them;
+- a first new section in Figma, designed by Claude from their components, in a copy of their frame;
+- a command for new sections, with a correction filed where it lasts, and two more sections built with it.
+
+**Own material in lessons:** yes. The product the designer works on, with their employer's OK.
 
 **Test fixture:** no.
 
 ## Welcome
 
-Welcome. This course gives your product a design brain: one folder where what's true about its design lives, so Claude Code works from it instead of from your briefing. Three lessons in Claude Code, with me as your mentor, on the product you work on, then a final task on your own.
+Welcome. In this course you build a design brain for your product: one folder that holds your design system, its rules and the components you use most. Claude reads that folder before designing, so a section Claude builds in Figma uses your components and follows your rules.
+
+There are two lessons, and you do both on the product you work on, so what you build is ready to use when you finish.
+
+## Where it lives
+
+- **Your folder is what you keep.** It's named after your product and sits on your computer. Keep it out of any folder a sync app manages, like OneDrive or iCloud's Desktop, because syncing can damage the files in it.
+- **Your Figma files stay in Figma.** Claude reads your library by its link and keeps a dated copy of what it read. When Claude designs, the folder's rules have Claude work in a copy of your frame, next to the original on the same page, and never in your team's library.
+- **Your other chats with Claude don't come in.** Only what you give Claude in this folder ends up in it.
+
+What you make is kept from the first lesson, so if you stop halfway, it's all still there. After the course you work with Claude in this folder, and I'm around for questions.
 
 ## What you'll get
 
-By the end, you ask Claude for a piece of design work in a line, and it comes back built on your product's design system, a key flow and the decision behind it. When something changes, you bring it in and Claude files it where it belongs. You'll have the design brain, a command for design work you do again, and your first correction, in the folder named after your product; ask me to open any file and read it.
+A new section of a screen becomes one line to Claude. You point Claude at a frame and say what the section is for. Claude builds it in a copy of your frame, from your own components. Then Claude reads the copy back, checks it against your design system's pages, and tells you what it found didn't match. You review it in Figma, because the check won't catch everything.
+
+You'll keep that one line as a command: a short file in your folder that Claude follows each time. It works because of what you build first:
+- your system's values and rules, in `design-system/DESIGN.md`;
+- a page for each component your sections use most, in `design-system/components/`, each one checked by you.
+
+Today, when AI designs for you, it uses colours and components your system doesn't have. After the course, Claude starts from yours, and the folder's rules tell Claude to ask you about anything your system doesn't cover.
+
+## Your version
+
+- **The question:** "Which part of a screen you're working on would you hand to Claude first?"
+- **What it fits:** a section or a variant of a screen in the existing product, built from its library, such as a form or a settings panel (FW2, FW3). Sections that need new images get placeholders: Claude can't add images to Figma (FW1). The part they name is Lesson 1's first section.
+- **Where it becomes theirs:** Lesson 1, as a first section Claude builds when they ask in plain words; Lesson 2, as a command of their own for every section after.
+- **What it doesn't do:**
+  - **Whole new screens or flows:** not reliable yet (FW3); left for later courses.
+  - **Change the team's library or the original frame:** Claude works only in copies of the designer's own frames, after their yes.
+  - **New images:** Claude can't add them to Figma; it leaves placeholders.
+  - **Copy, team documentation, specs and coded prototypes:** not in this course.
+  - **Keep the folder current, or be taught to:** bringing in a changed component works when the designer tells Claude, but no lesson practises it.
+  - **Research, flows and decisions:** research isn't brought in (it needs anonymising, which no lesson teaches); flows and decisions have room, set up, not taught.
+  - **Other design tools, or a View seat:** the course needs Figma with a Full seat (`input.md`).
+
+## Questions learners ask
+
+The mentor answers from these, in her own words. The codes in brackets are for the mentor, never said.
+
+- **Should I commit now, or try it first?** Try it. Everything you do here is on your real product, so none of it is wasted.
+- **Does my employer need to agree?** Yes. Bring in only what your employer has cleared for use with Claude, on a plan they approve. (A1)
+- **Will Claude change my team's library or my design?** The folder's rules let Claude write only into a copy of your own frame, after you've said yes to its plan. Figma's own advice is to keep a backup until you trust it, so duplicate the file first if it matters. (FW1; T17; the pattern's "How a write works")
+- **What do I need in Figma?** A Full seat on a Professional plan or above, and edit access to the file you'll work in. Your library should be published and enabled in that file. Your fonts need to be available in Figma, either as standard Google or Apple fonts or uploaded by your team. (FW1)
+- **My library uses styles more than variables.** That works. Claude checks each colour and text against your variables or styles, and asks you about any value your library doesn't name. (A4)
+- **Is writing into Figma free?** For now. Figma calls it a beta and says it will become a paid, usage-based feature. If that changes during the course, Claude can still read your library and write out each section's plan, and you build it in Figma yourself. (FW1, A5)
+- **How good is what Claude builds?** It varies. A few designers report small pieces coming out close to what they'd have made; others report mixed results, and whole screens are less reliable, which is why this course stays with sections. Claude's check helps, but you still review each section in Figma. (FW3, A2)
+- **Do my other conversations with Claude come in?** No. Only what you give Claude in this folder ends up in it.
+- **Who do I work with after the course?** Claude, in your folder. I'm here if you have questions.
+- **What happens to what I built if I stop?** It stays in your folder, and Claude can still work from it. You can come back to the course whenever you like.
+- **What if a component changes?** Tell Claude, and give Claude the new link. You'll have checked that component's page, so Claude shows you the change and waits for your yes before updating it. If Claude ever changes one without asking, type `/dawn:mentor` and tell me.
+- **Is my product's material safe?** Your folder stays on your computer, and I don't send any of it anywhere. What you work on with Claude goes to Anthropic, as in any chat with Claude. On Team and Enterprise plans it isn't used for training by default. On the personal plans, you choose whether it is, in Claude's settings under Privacy. (T11)
+- **Do I need to know code?** No. You talk to Claude in plain words.
 
 ## You can now
 
-You can now hand design work to Claude without briefing it on your design system, keep that knowledge current, and correct it so the fix lasts. You did it in Stop briefing Claude on your product, Capture why a key flow is designed this way, and Hand over a recurring design job, then on your own in Take a design change all the way. It's in your product's folder: the pages, `log.md`, your command, and its results in `work/`.
+You've made a first version of your product's design brain. Point Claude at a frame and say what a new section is for, and Claude builds it in a copy from your components and checks it against your system.
+
+Everything is in your product's folder:
+- the pages for your design system and components;
+- your command, and a report of every section the command built.
+
+The sections are in your Figma file, beside the frames you named. You did it in two lessons: Stop briefing Claude on your product, and Design sections from your components.
 
 ## After the course
 
-This week, bring in what changes as it happens: a component updated, a decision made, a study finished; add the next flow that matters. Run your command whenever that work comes up, and correct it where it lasts. At the end of the week, check your brain and settle what it finds. Good luck. Whenever you have a question about your brain, come back and type `/dawn:mentor`.
+Use your command for the next section you'd otherwise build by hand, so it starts from your components instead of a blank frame. When a component changes, give Claude the new link, so its page and your next section don't use the old one. Once a month or so, ask Claude to check your brain against your library, because the library moves on without telling the folder.
+
+**What's next:** this is a first version, and some things aren't in place yet. Claude builds sections, not whole screens or flows, and only your most-used components have pages. Your research isn't in the folder, and neither are the decisions behind your screens. You'll find what comes next at learnwithdawn.com.
+
+Good luck. Whenever you have a question about your brain, type `/dawn:mentor`.
 
 ## Name check
 
 | The name promises… | Kept? | Where, or what's missing |
 |---|---|---|
-| **"Build"** | **delivered** | Built in Lessons 1–2 from their own material, the agent drafting and them deciding. |
-| **"a design brain"** | **delivered** | The `design-brain` pattern: design system, components, a flow, a decision, findings, kept current. |
-| **"for your product"** | **delivered** | The product they work on, with their employer's OK, in every lesson. |
-| **"Set up the folder where your product's design knowledge lives"** (subline) | **delivered** | Lesson 1. |
-| **"so Claude Code knows your product without you explaining it"** (subline) | **partly** | Its design system, a key flow and its decision: yes (Lesson 1's run, Lesson 3's command). Other flows still need explaining until the learner adds them ("After the course"); and no instruction file stops every wrong assumption (W1). |
+| **"Build"** | **partly** | The designer decides what's true and the rules, checks the pages and approves each write; Claude drafts; the structure is the pattern's. |
+| **"a design brain"** | **partly** | The design system and its most-used components; room for flows and decisions; research not set up; keeping it current not taught (P3, #123). |
+| **"for your product"** | **delivered** | The product they work on, with their employer's OK. |
+| **"Set up the folder that holds your product's design"** (subline) | **partly** | Its design system and its most-used components. |
+| **"so Claude Code designs new sections in Figma from your components and rules"** (subline) | **partly: delivered for the sections they run it on, with quality that varies (A2)** | Lesson 1's first section, and Lesson 2's command on two more, in copies of their frames, each read back and checked against `DESIGN.md` and the component pages (FW2, FW3; the check an assumption, A4). |
+| **"without being briefed"** (subline) | **delivered, seen by the learner, not graded** | Every run is in a session told nothing (the work session after `/clear`). |
 
-**Sells it short:** the course keeps the why (a decision with who made it, research findings), not only the design system; and it keeps the brain current, which "set up" doesn't say.
+**Sells it short:** each section is read back and checked against the system before the designer reviews it, and the designer's corrections make the next one better.
 
 ## Questions for Martin
 
-Input changed since v1 (the fallback dropped, 2026-11-25): nothing carried.
+Only about the input, the machine, and the fit with what learners want. `input.md` changed since v4 (9a9bb16): nothing carries.
 
-**About the input:** none open. (The design follows the input's "Figma or a similar tool": Figma through its connector, other tools through exports.)
+**About the input:**
+- **The course depends on a beta feature** (writing into Figma; FW1): "free to use during the beta period. It will eventually become a usage-based paid feature." If it changes, Lesson 2 changes. "Questions learners ask" says so. **Martin's answer (2026-11-29):** accepted.
 
-**Where the machine fell short of the promise:** none open.
+**Where the machine fell short of the promise:**
+- None found. (The route follows the docs, T16: Figma's plugin in Claude Code works in the desktop app's local sessions and the terminal; to confirm in a real run, with the research tasks below.)
 
 **Between what learners want and what's promised:**
-- **"Lack of product/brand context"** (W1; two surveys and one designer): **met partly.** The brain gives the design system and a key flow's context; NN/G's respondent says no instruction file "completely stopped the agent from making wrong assumptions"; gaps are marked `[ASK]` and corrections filed. A real run should check how often a run still invents a value, component or reason, and how much explaining other flows still need. **Martin's answer (2026-11-25):** accept the gap; the checks go to the pilot.
-- **"Documentation goes stale"** (W2; one vendor, so an assumption): **a step toward it.** Checking against Figma and the shipped product and bringing changes in are taught; the time it takes isn't removed. A real run should check whether the brain is still current a month later. **Martin's answer (2026-11-25):** accept the gap; the check goes to the pilot.
+- **Designing in the existing product, not from scratch** (FW4, one learner): **a step toward it:** sections, not screens. A real run should check whether a section is useful enough to hand over, and how often its check finds drift. **Martin's answer (2026-11-29):** accepted.
+- **"Lack of product/brand context"** (W1): **met partly,** for the design system. A real run should check whether a section uses only library components and variables. **Martin's answer (2026-11-29):** accepted.
+- **"Documentation goes stale"** (W2, an assumption): **a step toward it:** the component pages are checked once against the library; keeping them current is set up, not taught. **Martin's answer (2026-11-29):** accepted.
 
-**Research tasks** (not questions):
-- Figma's connector in the Claude desktop app: its setup and tools; whether `get_screenshot` returns an image in Claude.
-- The claude.ai connector pages read first-hand (T2, T4: seen through search); Figma's seat pages on figma.com (T3: a secondary site).
-- Which other design tools a learner might bring, and what their exports carry (values, components).
+**Research tasks** (not questions), each to verify in a real run: that Figma's plugin's tools prompt under Accept edits, and their exact names for the scaffold's allow rules (T17); `use_figma`'s rate limits for writes (not stated); duplicating a frame with `use_figma` and reading it back without a screenshot; slots (F9 in the pattern); the setup page's Figma step (`start.html`).
 
 ## Assumptions
 
 | Assumption | Source | Lessons that depend on it |
 |---|---|---|
-| **A1.** The learner can get their employer's OK and an AI plan their employer approves, and, for a Figma user on Team or Enterprise, the Figma connector enabled (others work from exports). | research: NN/G (59% use only approved tools; privacy a barrier for 50%); T2 | all |
-| **A2.** Design-system formats built for coding agents serve a designer's own work with the agent; and exports (from Figma on a limited seat, or another tool) carry enough for Lesson 1, with values the designer types where exports don't show them. | `patterns/design-brain.md` A1; T1, T3; guess for other tools | 1, 3 |
-| **A3.** Flow pages, decision records carried over from software architecture, and agent-drafted findings checked by the designer work for design: no practitioner keeps flow pages; findings rest on one team without AI and an untested proposal; the three-participant rule on an unread listing. | `patterns/design-brain.md` A2, A3, A5 | 2 |
-| **A4.** A non-coding designer can bring a library into `DESIGN.md` and a few component pages in one lesson, the agent drafting. | guess | 1 |
-| **A5.** Documentation going stale (W2) is a want in-house designers share; and the why behind a design is something they need at hand. | research: Supernova (vendor) only; the pattern's Job line | 2 |
+| **A1.** The learner can get their employer's OK, a Claude plan their employer approves, the Claude app on their work computer, Figma's plugin in Claude Code, and, on a Figma Organization or Enterprise plan, their admin's approval for the server. | research: NN/G (59% use only approved tools); FW1 | all |
+| **A2.** Designers want AI designing inside their existing product, in Figma (FW4, one learner; the pattern's A11), and a section Claude designs from the library, checked against the brain, is good enough to hand over (FW3: few accounts, some self-interested; whole screens fail more). | FW3, FW4; `patterns/design-brain.md` (A11, F3–F10) | 1, 2 |
+| **A3.** A non-coding designer can bring a library into `DESIGN.md` and the two or three component pages a first section needs, check them, and have a first section built, in one lesson. | guess | 1 |
+| **A4.** Checking what Claude wrote against `DESIGN.md` and the component pages, by variables or styles, catches the drift practitioners report (raw hex, styles not applied, detached instances): the pattern's choice; no source runs it. | `patterns/design-brain.md` ("How a write works") | 1, 2 |
+| **A5.** Writing into Figma stays available and affordable after its beta. | FW1; `patterns/design-brain.md` A10 | 1, 2 |
 
 ## Prerequisites
 
-- **Have:** an AI plan their employer approves that includes Claude Code ("Pro, Max, Ultra, Team, Enterprise"; `courses/build-company-brain/v6/research.md` T1); Claude Code in the desktop app (the default) or the terminal; on Windows, Git for Windows; their design tool: Figma, ideally on a Full seat (T3) with the connector added at claude.ai (on Team or Enterprise an owner enables it, T2; a Figma Organization or Enterprise plan may need admin approval for MCP clients, T1); or another tool, or Figma without the connector, through exports.
-- **The learner's folder:** a new folder named after the product (`~/acme-app`), made at setup; the designer program's courses run in it. (The school's "one folder per business" becomes one per product: `design-notes.md`, departures.)
-- **Own material** (`input.md`, with the employer's OK): a document that says what the product is, or their own words; the design library (a Figma link, or exports from any tool) and old guidelines if any; screenshots of the shipped product for the screens that matter; one key flow's frames; one design decision they know the story of; user research or feedback whose notes they can anonymise; design work they do again, with real pieces of it (two for Lesson 3, past ones count, and a third for the final task that will need the design change); for the final task, a design change. **Kept out:** participants' and customers' names, contact details and anything identifying; passwords; anything the employer hasn't cleared for AI.
+- **Have:** a Claude plan their employer approves that includes Claude Code (Pro, Max, Ultra, Team or Enterprise, T12); the Claude desktop app (the default) or Claude Code in the terminal, which they or their IT can install; on Windows, Git for Windows; **Figma with a Full seat on a Professional plan or above, edit access to the file they work in, the library published and enabled in that file (components, with variables or styles), and the product's fonts available in Figma** (Google, Apple, or uploaded) (FW1); **Figma's plugin installed in Claude Code at user scope and signed in** (the setup page; it works in the desktop app's local sessions and the terminal alike, T16); their IT not blocking plugins or MCP servers (T18).
+- **The learner's folder:** a new folder named after the product (`~/acme-app`), outside any synced folder, made at setup.
+- **The data the course needs (P13),** from `input.md`, with the employer's OK: what the product is (a document or their words); the Figma library and old guidelines if any; three sections they'd build next, on screens they're working on (current work best), with no real customer data visible in those frames. **Kept out:** customers' and participants' personal data, in frames too; passwords; anything the employer hasn't cleared. **Narrowed:** research isn't brought in (P3, P7; Martin accepted for v3).
 - **Know:** how to type, copy and paste; nothing about code.
-- **Setup page:** the start page's app route, plus connecting Figma at claude.ai if they use Figma.
+- **Setup page:** the start page's app route, plus installing Figma's plugin in Claude Code (`claude plugin install figma@claude-plugins-official`) and signing in to Figma in the browser (FW1). At the first `/dawn:mentor`, Dawn asks about the training setting (T11) and, in the app, to pick Accept edits (T9).
+- **Permission mode:** the folder starts in Accept edits (T7, T9); Claude Code's prompt stays only on `CLAUDE.md`, skills and settings (T8); a change to a tier-2 page, and every write to Figma, is asked in the conversation first.
 
 **Before you buy:**
-1. Does your employer allow you to use Claude with your product's design material, on a plan they approve that includes Claude Code (Pro or above)? If you use Figma and Claude's Team plan, will an owner add the Figma connector?
-2. Can you share your design library: a Figma link (best: Claude reads it directly), or exports from Figma or another design tool (works too; you may type some values in)?
-3. Do you have a document that says what your product is, or can you say it in a few sentences?
-4. Is there one key user flow, and one design decision about it whose story you know?
-5. Do you have user research or customer feedback about it whose notes you can anonymise (take out names and anything that identifies someone)?
-6. Is there design work you do again and again (specs or handoff notes, design QA, research synthesis), with two real pieces of it?
-7. For the final task: will something change in your product's design during the course (a component that a flow uses), and will you have a piece of that recurring work that depends on it? A recent change counts, with work that followed it.
-8. On Windows, can you install Git for Windows? If you use Figma on an Organization or Enterprise plan, will your admin allow the connector?
+1. Does your employer allow you to use Claude with your product's design material?
+2. Does your Claude plan include Claude Code (Pro or above)?
+3. Has your employer approved that plan for work?
+4. Can you install the Claude app on the computer you work on, or have IT install it?
+5. Does your IT allow Claude Code plugins, so you can add Figma's?
+6. On Windows: can you install Git for Windows?
+7. Do you have a Full seat in Figma?
+8. Is your team's Figma plan Professional or above?
+9. Can you edit the Figma file you'd work in?
+10. Is your design system published as a Figma library?
+11. Is that library enabled in the file you'd work in?
+12. Does your library name its colours and text as variables or styles?
+13. Are your product's fonts available in Figma: Google fonts, Apple's, or uploaded by your team?
+14. On a Figma Organization or Enterprise plan: will your admin allow Figma's server for Claude?
+15. Can you say what your product is in a few sentences, or do you have a document that says it?
+16. Do you have three sections you'd build next, on screens you're working on?
+17. Are those screens free of real customer data?
 
 ## Learning path
 
+**The pattern** (`patterns/design-brain.md`: the brain 2026-11-25; what it produces and writing into Figma 2026-11-29; on `patterns/company-brain.md`) decides how the course is built; **the promise decides what's taught** (P3, #123): the design system and its components, and new sections built from them in Figma.
+- **Set up by the course** (the scaffold, written by `write-lesson` with Lesson 1; never judged):
+  - **the tree:** `CLAUDE.md`, `index.md`, `log.md`, `product.md` (in the map), `design-system/DESIGN.md` and `design-system/components/`, `flows/`, `decisions/`, `notes/`, `inbox/`, `sources/` (with `sources/figma/`), `archive/`, `work/`, and the `bring-in` and `check-brain` skills, their descriptions in the designer's words (T10);
+  - `CLAUDE.md`'s map and rules, with the pattern's "Design rules": never invent a value, component or variant (`[ASK]`); read Figma by link, only what the task needs, saved to `sources/figma/` before citing; **never write to the shared library; write only to a duplicate of the designer's own frame, beside the original, after their yes to the plan, then read it back and check it against `DESIGN.md` and the component pages by variable or style, fixing what the system settles and reporting what it can't; where the library leaves a value unnamed, ask; leave image placeholders, since images can't be added** (the pattern's "How a write works"); research isn't brought in here;
+  - `.claude/settings.json`: allow rules for Figma's read tools, so reads don't prompt; writes (`use_figma`) keep Claude Code's prompt, the second yes after the plan (T17; the exact tool names to verify in a run);
+  - the page shape with footnotes; `DESIGN.md` in the DESIGN.md format;
+  - tier 2 held as the company-brain pattern says; verified components asked before changing;
+  - a command's every run saved to `work/<job>/` (the plan, the check's report, the duplicate's link);
+  - **set up, not taught:** bringing in a change, the parity check, flows and decisions;
+  - **left out:** `users.md`, `voice.md`, `research/`;
+  - the work session after `/clear`; files open by asking (T13); `.gitignore` for `inbox/`.
+- **Drafting from the learner's material** (P6): Claude drafts only what the library, documents and guidelines state, marks every gap `[ASK: …]`, shows disagreements and asks; Claude writes no rule or "never".
+- **The learner's:** what's true; the rules and "never"s; which version wins; which components get a page and checking each; **each write's plan, yes or no**; what a good section must get right; what the command brings back instead of deciding; each correction and its reach; reviewing each result in Figma (P6).
+
+**Help shrinks** (P4): Lesson 1 names each decision and teaches the idea, with a contrast from another situation; Lesson 2 has the learner name what their sections need, and the mentor asks only about what they missed.
+
 | # | Name (its outcome) | Capability (what of the promise it practises) | Job (a change in your week) | Replaces (stop doing…) | Artifact (and "You decide: …") | Evidence in the workspace |
 |---|---|---|---|---|---|---|
-| 1 | **Stop briefing Claude on your product** | Getting a piece of design work done without briefing: the agent drafts the product and its design system from what the designer has, settles where sources disagree with them, and works from it | "I don't paste our guidelines into Claude any more. I ask for a piece of design work in a line, and it uses our components and rules." | Pasting guidelines, screenshots and context into every chat (W1, W3) | **`product.md`, `design-system/DESIGN.md`, a page for each of the few components they use most, and "Who decides what" in `CLAUDE.md`.** The first step ends with a usable draft: `product.md` from a document or their words. Then the library (Figma's connector, or exports from any tool) into `DESIGN.md` and component pages; where old guidelines, Figma and the shipped product disagree, each difference shown with its sources. Then one piece of design work asked for in a fresh session. **You decide:** what's true about the product; what stays out of the brain; the design system's rules and "never"s; which version wins where sources disagree; which calls are yours and which someone else's. **Required:** the pattern's folder, page shape, `sources/figma/`, tiers and rules; values not readable from exports stay `[ASK: value]`, never invented. | `product.md` approved with no `[ASK]` in its summary; `DESIGN.md` with its rules settled; component pages; each disagreement settled in `log.md`; "Who decides what" set; a result in `work/` that cites the brain |
-| 2 | **Capture why a key flow is designed this way** | Keeping the why behind a key flow: the flow, its decision with who made it, and research findings anonymised, linked so the agent can answer from them | "When someone asks why our onboarding works the way it does, I ask Claude, and it answers from the decision and the research, with who decided." | Answering "why is it like this?" from memory (A5) | **A flow page from its frames; a decision naming who made it; a study with its findings; then a question about the flow asked in a fresh session.** **You decide:** what the flow is for and what's wrong in the draft; the decision's story and who made it; what's anonymised and what stays out; which drafted findings match the notes. **Required:** `/bring-in` routes the material; findings start as drafts; anecdote or pattern by the pattern's rule (three participants); decisions never edited. | A flow page linked to its decision and findings; a decision naming who decided; findings with participant codes and no names, checked; a result in `work/` that answers from them |
-| 3 | **Hand over a recurring design job** | Handing over design work done again, from the brain, and correcting it so the fix lasts | "The specs (or the QA pass, the synthesis) I write again and again are one command now, built on our components and decisions, and when I correct one, the fix sticks." | Writing each spec or handoff from scratch, and fixing the same AI mistake by hand (W1; research §2) | **A command in `.claude/skills/`, its results in `work/`, and a correction filed where it lasts.** **You decide:** the job and what it produces; what a good result must get right, checkably; which pages it reads; each correction and its reach. **Required:** the command's fixed instructions (read the rules and pages named, mark anything missing `[ASK]`, save the result, cite its pages). | The command; a result in `work/`; a correction in its file with a `correction →` line; a later result that follows it |
+| 1 | **Stop briefing Claude on your product** | **Getting the design system into the folder once, checked against the library, so Claude designs from it in Figma** | "I gave Claude our library once. Then I asked it for the filters panel on the bookings screen, and it built it in a copy, from our own components." | Pasting guidelines into every chat, or asking AI for a design and cleaning up what it invented (W1, W3, FW3) | **`product.md`, `design-system/DESIGN.md`, and a verified page for each of the two or three components the first section needs.** <ul><li>**The first step ends with a draft** (P4): `product.md`.</li><li>**The library** by link through Figma's server (saved to `sources/figma/`); Claude drafts `DESIGN.md`'s values (variables or styles); the learner settles disagreements with old guidelines and writes the rules and "never"s, Claude showing the guidelines' rules only as material.</li><li>**The component pages** for the section they named (Your version), each checked against the library and marked `verified`.</li><li>**The run:** in the work session, after `/clear`, the learner asks in plain words for that section; Claude shows its plan, and on their yes builds it in a copy of the frame, reads it back and reports (P5: a piece they keep, in Figma). Theirs to review, not checked (#114).</li></ul> **You decide:** what's true; which version wins; the rules and "never"s, in their words (taught: the why tells Claude which of two options to pick, I1); which components get a page; each page checked (taught: once verified, Claude asks before changing it); the plan, yes or no (taught: nothing is written until you say yes, and only to a copy). **Required:** the scaffold; Figma read by link, saved before citing; footnotes; the log. | `product.md` and `DESIGN.md` with no `[ASK]` in their summaries, `DESIGN.md` with at least one rule with its reason and one prohibition; each named component page `verified` (or left `draft`, not promised). The first section is the learner's to see. |
+| 2 | **Design sections from your components** | **Making the section job a command of your own, and correcting it so the fix lasts** | "When a screen needs a new section, I give Claude the frame and a line about it. It builds it from our components in a copy and checks it against our rules, and when I correct it once, the next one has it." | Building each section by hand, or re-explaining the same rules every time (FW3, FW4) | **`/<your-section>`,** a project skill (T10) working from `DESIGN.md` and the component pages, writing through Figma's server (FW2), every run's plan and report saved in `work/<job>/`, and a correction filed where it lasts. **The job is the learner's:** new sections of screens in the existing product, built again, that they'd review before keeping. **You name and decide,** from Lesson 1: what a section must get right, checkably (taught: "on-brand" fits anything; "only library components, auto layout throughout, every colour a variable or style" is checkable); what it needs (the target frame's link and a line about the section); what it brings back instead of deciding (a component the library doesn't have, a pattern the system doesn't cover); **after reviewing the first run in Figma:** what was wrong, the rule in their words, and its reach (`DESIGN.md`, a component's page, `CLAUDE.md`, or the command). **Required:** the skill's file and frontmatter; it reads the pages, plans, writes only to a copy after the learner's yes, reads back and checks (the pattern's "How a write works"), saves the plan and report; the log. **The second run,** on a new section after the correction, is the lesson's last thing. | The command in the learner's words; the correction in the file its reach says, with its `log.md` line. The runs and the sections in Figma are the learner's to see (P8, #114). |
 
-**Final task: Take a design change all the way.** A design change that touches both a component and a flow (a component changed for a reason, which a flow uses), taken through with no help: brought in, the component page and `DESIGN.md` updated, and the brain checked against Figma and the shipped product (Lesson 1); the flow page and a new decision with who made it, and any finding behind it (Lesson 2); the command run on work that needs the change, in a fresh session, and what the result teaches added where it lasts (Lesson 3). Evidence: the pages the change touched and their `log.md` lines; each check finding settled; a decision naming who decided; a result in `work/` newer than the change, citing it; a rule or check added from the run.
+**Final task:** none (P9: not in a program). The course is complete when Lesson 2 passes.
 
 ## Material
 
 | Lesson | Own material | How it gets in | Kept out |
 |---|---|---|---|
-| 1 | What the product is; the library and old guidelines; screenshots of the shipped product | Typed, or a document dropped in or exported (PDF; a Notion or Confluence export); a Figma library by link through its connector, saved to `sources/figma/`; any tool's library as exports in `inbox/`; screenshots in `inbox/` | Anything the employer hasn't cleared; passwords |
-| 2 | One key flow's frames; one decision's story; research or feedback notes | Frames by Figma link through the connector, or as exports or screenshots from any tool; the decision typed; notes anonymised by the learner first (participants by code), then dropped in | Names, contact details, anything identifying; notes that can't be anonymised stay out |
-| 3 | Their recurring design job, two real pieces (past pieces count) | Typed in the work session when it runs | As in Lessons 1–2 |
-| Final | A design change touching a component and a flow, and a piece of the recurring work that depends on it (a recent change and work that followed it count) | As in Lessons 1–2 | As in Lessons 1–2 |
+| 1 | What the product is; the Figma library and old guidelines; the first section they named, on a screen they're working on | Typed, or a document exported (PDF; a Notion or Confluence export); the library and the frame by link through Figma's server, saved to `sources/figma/` | Anything the employer hasn't cleared; passwords; customers' personal data, in documents or frames; research |
+| 2 | Two sections to build, on screens they're working on | The target frame's link and a line about each section, given in the work session with the command | As in Lesson 1 |

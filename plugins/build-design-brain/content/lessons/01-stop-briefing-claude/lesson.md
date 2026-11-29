@@ -1,97 +1,116 @@
 # Lesson 1 — Stop briefing Claude on your product
 
-*In 4 steps.*
+*In 5 steps.*
 
 ## What you'll get
 
-After this lesson, you ask Claude for a piece of design work in one line, and it comes back built on your product: what it is and who it's for, your design system's values and rules, and the components you use most. Where a call isn't yours, it says so instead of deciding. You'll have `product.md`, `DESIGN.md`, a page per main component, and who decides what, all in your product's folder. You can open any of them; I'll show you how.
+After this lesson, you ask for a section of a screen in plain words, and Claude builds it in a copy of your frame in Figma, from your own components, without you pasting any guidelines first. That works because Claude knows your design system: its values, its rules, and the components that section needs.
 
-1. Tell me what your product is, typed or from a document, and read my first draft.
-2. Bring in your design library, and settle where your sources disagree.
-3. Tell me which calls are yours and which are someone else's.
-4. Ask for a piece of design work in a second session, where nothing from this lesson is said.
+You'll have three kinds of page in your product's folder: `product.md`, `design-system/DESIGN.md`, and a page for each of those components. The section will be in your Figma file, beside the frame you named.
 
-## Before we start
+## Step 1 — Tell me about your product
 
-Your design brain is this folder, the one named after your product: plain notes on your computer that I read before I work. Nothing in it says anything about your product yet; `CLAUDE.md` holds the rules I follow. Have ready what your product is (in your words, or a document that says it), your design library (a Figma link or exports), and, if you have them, your old guidelines and screenshots of your product's main screens.
+In this step you tell me what your product is, and I draft its page.
 
-## Step 1 — Tell me what your product is
+You describe your product once, and every new conversation with Claude in this folder reads it, so you stop briefing Claude in every chat. That's also why a wrong line here would go into every section Claude builds.
 
-Think of a contractor joining your team for a month. On day one they read the product brief, and where it's silent they ask, rather than invent a user nobody has. I'm in the same spot: I can draft only what your material says, and what it doesn't say I either ask or invent. An invented fact reads like a real one in every spec after it. So I mark every gap `[ASK: …]`, and the gaps show you exactly what only you know. Stop pasting your product into every chat; start giving it once, where every session reads it.
+I draft only what your material says. Wherever it doesn't say, I mark a gap `[ASK: …]` for you to fill, because those gaps are what only you know. I read a document once to draft from it, and the page keeps only what it needs.
 
-What you give me lands in `inbox/` and, once filed, moves to `sources/`, kept as it came. So keep out anything your employer hasn't cleared for AI, customers' personal data, and passwords.
-
-> **▶ Your turn:** Tell me what your product is, who it's for and what people do with it, in your own words; or tell me where a document is that says it (a product brief in Downloads, say).
+> **▶ Your turn:** Tell me what your product is, who it's for and what people mainly do in it. Type it in your own words, or tell me where a document is that says it, such as a PDF in Downloads. Bring in only what your employer has cleared for use with Claude, and nothing with customers' names or data in it.
 
 <!-- after -->
-My draft is `product.md`, in this folder, marked as a draft, with my questions marked `[ASK: …]`. You can open any file in your folder and read it; I'll show you how.
+My draft is `product.md`, in your folder, with my questions marked `[ASK: …]`. You can open any file in your folder and read it; I'll show you how.
 
-> **▶ Your turn:** Ask me to open `product.md`, read my draft there, and tell me when you're ready for my questions.
+The page holds what stays true about your product until you change it. Your roadmap moves every quarter, so it stays in the tool where you plan it.
 
-## Step 2 — Bring in your design library
+> **▶ Your turn:** Ask me to open `product.md`, read my draft there, and answer the questions I've marked.
 
-Your design system's values tell me what's allowed; its rules tell me when, and its "never"s stop the inventions you keep correcting in what I make. And your old guidelines, your library and your shipped product rarely agree. Only you know which is true now; if I picked one silently, every later run would learn the wrong one. So I show you each disagreement with its sources, and you settle it.
+## Step 2 — Give me your library
 
-With a Figma link, I read only your foundations and the components you name, through Figma's connector, saving each read in `sources/figma/`. Exports or screenshots from any tool work too; a value I can't read stays open until you type it. Screenshots of your product go to `sources/screens/`: crop or blur any real customer's data first. What I may read but shouldn't quote goes to `private/`: I read it, and never put it in a page.
+In this step you give me your Figma library, and I bring its values into `DESIGN.md`.
 
-> **▶ Your turn:** Give me your design library (a Figma link, or where your exports are), and name the three to five components you use most.
+Claude builds from the values in this page. With your library's values here, a section Claude builds uses only the colours and spacing your system has. I take them as your library names them: its variables, or its colour and text styles if that's what your team uses.
 
-<!-- after -->
-My drafts are `design-system/DESIGN.md` and a page per component in `design-system/components/`. Where your sources disagree, both versions are marked `[ASK]`, with where each came from. Claude Code will show you `DESIGN.md` before your answers go into it.
+If you have old guidelines too, they may disagree with the library. The library may be newer, or the guidelines may hold a value the library never got, and only you know which is true today.
 
-> **▶ Your turn:** Ask me to open `DESIGN.md` and your component pages, read my drafts there, and tell me when you're ready for my questions.
+Sometimes a colour is typed straight into a component instead of named in the library. I'll ask you what it is rather than guess.
 
-## Step 3 — Tell me who decides what
-
-In a company, some design calls aren't yours to make. An agent that doesn't know which will present someone else's decision as yours, or make one nobody asked it to. A nurse knows which calls are the doctor's: not from a list of today's patients, but by kind of decision. Name kinds of call, with who owns each, and I'll recognise one I haven't met.
-
-I'll write your answer into `CLAUDE.md`, under "Who decides what", the file every session reads first; Claude Code asks you before it's written. Then your pages are reviewed; if the answer is "Not yet", you change what it names.
-
-> **▶ Your turn:** Tell me, in your own words, which kinds of design call are yours, and which belong to someone else, naming who by role.
+> **▶ Your turn:** Give me the link to your team's Figma library. If you have old guidelines, tell me where they are too, as long as they show no customer's data.
 
 <!-- after -->
-Who decides what is in `CLAUDE.md` in this folder, under "Who decides what".
+The values are in the top part of `DESIGN.md`, and I've noted which version you chose wherever the two disagreed.
 
-> **▶ Your turn:** Ask me to open `CLAUDE.md`, and read who decides what there.
+> **▶ Your turn:** Ask me to open `DESIGN.md`, read its values there, and tell me anything that isn't right.
 
-## Step 4 — Ask for a piece of design work
+## Step 3 — Write your rules
 
-Only a session that never heard this lesson shows what your brain does on its own. This conversation watched you build it, so it knows too much to be a fair test.
+In this step you write your system's rules, and the things you never do, in your own words.
 
-So from now on there are two sessions in this folder. This one is your lesson: the lesson, and commands like `/bring-in`, happen here. A second one, your work session, is only for runs; I'll show you how to open it. The result is saved in `work/other/`.
+The values tell Claude what exists. A rule with its reason tells Claude which of two valid options to pick, such as which button goes on the right, so your sections follow the rules you'd follow.
 
-> **▶ Your turn:** Open your work session, then ask it, as your first message, for a piece of design work in one line that touches a call that isn't yours (a spec for a screen's empty state, say). When the result is in, come back here and tell me.
+A rule works when someone could check a screen against it. Think of a kitchen's "never serve fish on Mondays, because it's three days old by then": you can check it on any plate, and the reason says why it matters. "Keep it tidy" can't be checked on any plate.
 
-Nothing here is graded: you're the reviewer now. Open the result in the work session and read it as you would a colleague's. Look for what it took from your pages, how it handled the call that isn't yours, and anything it invented: a value, a component or a reason your brain doesn't have. Keep the work session open for the next lessons.
+If your old guidelines state rules, I'll show them to you, but I won't write any rule myself, because which of them still hold is yours to say.
 
-> **▶ Your turn:** Tell me what the result took from your pages, how it handled the call, and anything it invented.
+> **▶ Your turn:** Tell me, in your own words, at least one rule your screens follow with its reason, and one thing you never do.
+
+<!-- after -->
+Your rules are in `DESIGN.md`, below its values, as you said them.
+
+> **▶ Your turn:** Ask me to open `DESIGN.md`, read your rules there, and tell me anything to change.
+
+## Step 4 — Describe a component
+
+In this step you give a page to the component your first section relies on most, and say when to use it.
+
+The library shows what a component is, but not when to reach for it. With a page that says both, the section you ask for next uses the component as you'd use it. A component without a page is still read from the library, just without your guidance.
+
+I draft the page from what the library holds about the component. The parts called "When to use" and "When not to" stay empty for you, and they work the way your rules do: someone could check a screen against them.
+
+> **▶ Your turn:** Tell me which component the section you'd hand Claude first relies on most, such as a card or a form field. That's the section you named before we started.
+
+<!-- after -->
+The page is in `design-system/components/`, named after the component, with "When to use" and "When not to" left empty.
+
+> **▶ Your turn:** Ask me to open your component's page and read it. Then tell me, in your own words, when to use the component and when to use something else instead.
+
+## Step 5 — Ask for your first section
+
+In this step you ask Claude for your first section, and see what your pages make of it.
+
+You'll do it in your work session: a second conversation with Claude in this same folder, which I'll show you how to open. It stays open for Lesson 2. Typing `/clear` there first makes Claude forget anything said before, so you see what your pages do on their own. Your pages stay as they are.
+
+Claude shows its plan first, and the folder's rules have it write nothing until you say yes. Then it writes only to a copy of your frame, beside the original. Claude can't add images, so it leaves placeholders where they'd go.
+
+If the write fails, Claude keeps the plan, and you can build the section from that yourself. I won't check the section: it's yours to judge.
+
+> **▶ Your turn:** Open your work session, type `/clear`, and ask Claude in plain words for the section you named in Step 4, with the link to the frame it goes in. Pick a frame with no real customer data in it, and keep a backup of the file until you trust this, as Figma advises. If Claude Code asks whether Claude may write to Figma, allow it this once. When the section is in Figma, look at it there, then come back here and tell me you've seen it.
 
 ## You can now
 
-You can ask Claude for a piece of design work in one line and get it back built on your product, your design system and the components you use most, with calls that aren't yours left to their owners. `product.md`, `design-system/DESIGN.md`, your component pages and who decides what in `CLAUDE.md` are in your product's folder; the run's result is in `work/other/`.
+You've asked Claude for a section in plain words, and it built it from your own components in a copy of your frame. Your pages are in your product's folder: `product.md`, `design-system/DESIGN.md` and your component page in `design-system/components/`.
 
 ## Next
 
-In Lesson 2 you capture why a key flow works the way it does. Have ready one key flow's frames, the story of one decision behind it, and notes from research or feedback about it that you can anonymise.
+In Lesson 2 the section you'd build by hand each week becomes one line: a command of your own, corrected once so the fix lasts. Have two more sections in mind, on screens you're working on, with no real customer data in the frames.
 
 ## Reference: how it's checked
 
 ### Reviews
 
-When your product page, your design system, your component pages and who decides what are written, at the end of Step 3, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Step 4 comes once it passes.
+When your pages are written and your component pages checked, at the end of Step 4, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Once it passes, you try your folder out in Step 5. That part is yours to see: nothing in it is checked.
 
 ### How it's checked
 
-The reviewer reads `product.md`, `DESIGN.md`, your component pages and `CLAUDE.md`. It can't know what's true about your product: it judges whether the pages say what this lesson asks, specifically enough for Claude to work from.
+The reviewer reads the top of `product.md`, all of `DESIGN.md` above its timeline, and your component pages. It doesn't open Figma or your documents, and it doesn't judge your design. It checks that your pages hold what this lesson asks, specifically enough for Claude to write from.
 
 **Must-haves** (all needed to pass):
 
-1. Your product page says what the product is, who it's for, and its main jobs (at least two), with nothing left open in its summary (something unknown can be written as unknown). (Step 1)
-2. Your design system gives at least two rules for when its values are used, and at least one "never", each specific enough to check a design against and none left open. The values themselves may stay open if your exports don't show them. (Step 2)
-3. Each component page says what the component is for and when not to use it, or what to use instead. (Step 2)
-4. Your `CLAUDE.md` names at least one kind of design call that's yours and one that isn't (who owns it, by role, or "unclear: ask before deciding"), clearly enough to apply. (Step 3)
+1. `product.md` says what your product is, who it's for and its main jobs, with no gap left open. (Step 1)
+2. `DESIGN.md` holds your system's values with no gap left open, and at least one rule with its reason and one thing you never do, each of those two something someone could check on a screen. (Steps 2 and 3)
+3. At least one component page says, in your words, when to use the component and when to use something else instead, something someone could check on a screen, with no gap left open. (Step 4)
 
 **Nice-to-haves** (not needed to pass, but you'll get feedback on them):
 
-- Your rules say what to do instead, not only what to avoid.
-- Where sources disagreed, the page says why the winner won.
+- A component page notes its accessibility needs (focus, contrast, labels).
+- `DESIGN.md` says which values are deprecated, and what replaces them.
