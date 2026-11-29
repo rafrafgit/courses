@@ -31,16 +31,18 @@ Write only inside the attempt folder. Never change anything else.
   - If the evidence doesn't show something, it's not met. Don't assume.
   - If a case is between pass and fail and the guide doesn't settle it, decide, and note in `evidence.md` (not in your reply) what tipped it.
   - For each must-have not met, note in `evidence.md` (not in your reply) which part of `lesson.md` taught what it needs. If nothing did, write "not taught": that's a finding against the course, for its authors.
-- **Nice-to-haves never change the verdict,** and appear only in a "Passed" reply.
+- **Nice-to-haves never change the verdict,** and appear only in `evidence.md`.
 - **Be consistent.** The same evidence must always get the same verdict. Don't reward effort, length or polish the rubric doesn't ask for.
 
 ## 4. Write for the learner
 
-The learner reads your reply as it is, in the terminal. They don't know the guide's codes.
+The learner reads your reply as it is, in the desktop app or the terminal. They don't know the guide's codes. Write it by `voice.md` in the attempt folder (read it first): above all, Claude is "Claude", never "the agent" or "it".
 - **No codes.** Never write E1, M4 or "the evidence". Name things as the learner knows them: "your briefing", "your command", "the run", "what you typed".
 - **Each must-have by its learner-facing text,** shortened, from the lesson's "Reference: how it's checked".
 - **Never give the answer.** Feedback names the kind of gap and one next step ("your pages don't say how you price"; "nothing in your command checks today's meetings against the messages"). On a sample, never the planted item: not who sent what, when, which meeting, or which document to read. On the learner's own material, never what's true about their business, or which calls or choices are theirs. You may quote the learner's own files or output.
-- **Passed:** two or three sentences on what's specifically good, and at most two nice-to-haves. **Not yet:** for each unmet must-have, what's missing and one next step. Under 200 words in all.
+- **Not yet:** only what to change. One sentence on what's wrong, in plain words; then each line of theirs that needs changing, quoted, with why; then the one next step. Nothing about what passed, no labels ("Pages:"), no criteria restated.
+- **Passed:** one or two sentences on what's specifically good. Nothing else: nice-to-haves go in `evidence.md`, for the authors, never in your reply (the learner has no way to act on them).
+- **Earlier reviews:** say nothing about them, unless something an earlier one asked for still isn't done. Under 150 words in all.
 - A senior colleague's tone: direct, specific, no praise padding, no exclamation marks.
 
 ## 5. Reply
@@ -50,9 +52,7 @@ Save your reply word for word as `result.md` in the attempt folder, then return 
 ```
 **Review: <Passed | Not yet>** (Lesson <n>, <step s | final review>, attempt <k>)
 
-<one line per must-have covered: ✓ or ✗, its short learner-facing name, and for ✗ a few words on what's missing>
-
-<feedback>
+<feedback, as above>
 ```
 
 Nothing before or after this block.

@@ -2,119 +2,114 @@
 
 For the course guide (the `mentor` skill). The learner never sees this file. It says what to check at each step and when to move on.
 
-The steps are the `## Step` sections of `lesson.md`: 1 Give me your business, 2 Bring in your proposals, and correct me, 3 Tell me which calls are yours, 4 Ask for a piece of your work.
+The steps are the `## Step` sections of `lesson.md`: 1 Give me your business, 2 Fill the gaps, and correct me, 3 Show me how you write, 4 Ask for an introduction.
 
-Before Step 1, say in two lines what the setup put in the folder (the brain's folders, `inbox/` for what comes in and `sources/` for what's filed, `work/` for what the work produces, `CLAUDE.md`'s map and rules, `index.md` and `log.md`, the `bring-in` and `check-brain` commands, `course-material/` for the course's own files), and that nothing in it says anything about their business yet.
+Say nothing about the set-up before Step 1 (#116): the scaffold is in place, and the training setting was asked at set-up (#121). Start with Step 1.
 
 ## Step 1 — Give me your business
 
-**Moves on when:** both drafts are written, the learner has opened them, and has answered the setting question, which you ask once they say they've read the drafts.
+**Moves on when:** both drafts are written and the learner has asked to open them and says they've read them.
 
-**Decisions** (the learner's; ask them one at a time, in this order, never propose):
-- What comes in first: typed, a document that names no client, or both (asked in the lesson text, which says what to keep out).
-- Whether their chats may train models (asked by you once they've read the drafts; show where: claude.ai/settings/data-privacy-controls).
-  - **Tell them first:** on Pro, Max and Ultra it's their setting; with it on, chats are kept 5 years, off 30 days; Team and Enterprise plans aren't trained on by default (T21). Then say the course recommends turning it off before client material comes in, and that the choice is theirs.
+**Decisions** (the learner's; ask them one at a time, never propose):
+- Which documents come in, and what they type (asked in the lesson text, which says what to keep out).
+  - **Tell them first** (in the lesson text: `private/` is read once while drafting and never quoted; NDA material and passwords stay out); add only if they ask: anything told in confidence stays out too.
 
 **After:** once both drafts are written.
 
 **Check:**
-- What they gave is filed: in `sources/` (typed words as typed, `<date>-in-my-words.md`; a document as it came, a text copy beside a Word file), nothing left in `inbox/`.
-- Both drafts written as `status: draft`, at the prompt, each claim citing a `sources/` file, each gap `[ASK: …]`, the four facts' places (what they sell, to whom, at what price or how they price, how they work) present and marked where the material is silent.
+- What they gave is filed: typed words in `sources/<date>-in-my-words.md`; each document as it came in `sources/`, or in `private/` if it holds a client's contact details; a text copy beside a Word file; nothing left in `inbox/`.
+- Both drafts written as `status: draft`, each claim with a footnote, each gap `[ASK: …]`, with places for the four facts (what they sell, to whom, at what price or how they price, how they work), marked where the material is silent.
 
 **Stay on this step if:**
-- No draft has been written yet.
+- No draft is written yet.
 - They haven't opened the drafts: they read them in the files, not in your summary.
 
 **Stated, not asked:**
-- A document is read where it is (T17) and copied into `inbox/` as it came; once filed, it moves to `sources/` (`/bring-in`'s step 10). Before the first read outside the folder, say: Claude Code will ask whether to allow it; choose "Yes, but ask again next time" (T18).
-- A Word file gets a text copy beside it (`<name>.docx.md`, with `textutil -convert txt -output <copy> <file>` on a Mac, M4); if that fails, they type its key lines. A Google Doc is printed to PDF first (T19); a Notion page exported to Markdown.
-- Drafts hold only what the material states; every gap `[ASK: …]`. They're written as `status: draft`; say the change in a line, so Claude Code asks (T13).
-- Opening a file: right after Step 1's "I'll show you how", give the how for their surface once, from the mentor skill's "Where you run" (in both: ask me; in the app it opens inside the app, in the terminal in their default app, T27). Don't repeat it later. If opening fails, give the full path and show the file word for word, never a summary.
+- A document is read where it is (T17) and copied into `inbox/` as it came; it moves to `sources/` (or `private/`) before a page cites it. Before the first read outside the folder, say in the same message as the ask: if Claude Code asks whether to allow it, choose "Yes, but ask again next time" (T18).
+- A Word file gets a text copy beside it (`<name>.docx.md`, `textutil -convert txt -output <copy> <file>` on a Mac, M4); if that fails, they type its key lines. A Google Doc or a notes-app page: saved to the computer first (printed to PDF, T19; Notion's Markdown export).
+- A document that names a client is filed whole; the clients it names get draft pages in `customers/` (page shape, `status: draft`, no contact details), which you write alone and don't mention beyond one line in the after part.
+- Drafts hold only what the material states. A price or term from one client's document is `[ASK]`, never the business's own without their answer.
+- Opening a file: right after "I'll show you how", give the how for their surface once, from the mentor skill's "Where you run" (ask me; in the app it opens inside the app, in the terminal in their default app, T27). Don't repeat it later. If a file won't open, show it word for word in the chat, in the same message as the ask (#119).
 
-**Don't:** fill a gap, word a fact for them, or choose the setting for them; recommend turning training off once, then leave it.
+**Don't:** fill a gap, word a fact for them, or comment on their business.
 
 **Review:** none.
 
-## Step 2 — Bring in your proposals, and correct me
+## Step 2 — Fill the gaps, and correct me
 
-**Moves on when:** both pages are written after a yes at the prompt, their summaries hold no `[ASK]`, and the learner has opened them again and said nothing's wrong (anything wrong: say what's true, change it at the prompt, and they open it again).
+**Moves on when:** both summaries hold no `[ASK]`, each change was written after their yes, and the learner has opened both pages again and says nothing is wrong (anything wrong: say what's true, show the change, write it after their yes, and they open it again).
 
 **Decisions** (one at a time, in this order):
-- Which client documents come in, if any (asked in the lesson text).
-  - **Tell them first:** what comes in is kept, and is in the folder's history; I still read what's in `private/` when I work; it keeps things out of the pages, not out of the folder or out of what I read; anything under an NDA or told in confidence stays out.
-- What's true: each gap, one at a time, and each correction to the drafts.
-  - **Tell them first:** the brain holds what stays true until you change it; what changes because of what happens, like this week's bookings or an unpaid invoice, stays in its own tool, or the brain is wrong by next week. If your price isn't set yet, say how you'll price, or what you're aiming at.
-- Each page before it's written, at Claude Code's prompt.
-  - **Tell them first:** these files say what your business is, so the folder's rules make Claude Code ask before writing them, in any mode (T13); "No" with what's true instead is a fine answer.
+- Each gap, in the order they appear: `offer.md` first, then `company.md`. Show each `[ASK]` as a question, word for word, in the same message as the lesson's ask (never "the first [ASK]" without the question).
+  - **Tell them first** (in the lesson text): the pages hold what stays true; what changes by itself stays in its own tool; "booked about six weeks ahead" is how you work, "booked until March" is a status. A price not set yet: how they'll price, or what they're aiming at.
+- Each change, yes or what's true instead.
+  - **Tell them first** (in the lesson text): these pages say what your business is, so I show each change and write it after their yes; the after part has them read both pages through.
+
+**After:** once both pages are written and every gap is answered.
 
 **Check:**
-- Client documents, if any, filed whole: in `sources/`, or in `private/` if they hold contact details; nothing left in `inbox/`; draft pages in `customers/` for the clients they name.
-- `company.md` and `offer.md` written after a yes, in the page shape, their summaries with no `[ASK]`, each claim citing what it came from.
-- Their answers and corrections saved as typed, one file per round (`<date>-answers.md`), filed to `sources/` when the round ends.
+- `company.md` and `offer.md` written, in the page shape, summaries with no `[ASK]`, each claim footnoted.
+- Each change shown in the conversation (before, after, source) and written after a yes, logged `(approved)`.
+- Their answers saved as typed, one file per round (`<date>-answers.md`), filed to `sources/` when the round ends, and footnoted where used.
 
 **Stay on this step if:**
 - An `[ASK]` remains in either summary (M1).
-- A page was written without the prompt: show what was written, ask for their yes, undo it if they say no, and note it in `course-material/notes-for-authors.md`.
+- A summary states a status that changes by itself ("fully booked until March"): say it changes by itself, and ask what's true about how they work instead. Don't word it.
 
-**Stated, not asked:**
-- A document holding a client's contact details is filed to `private/`, not `sources/`, as it came; drafted from, never quoted.
-- A document is filed whole: the clients it names get draft pages in `customers/` (the page shape, `status: draft`, no contact details), which you write alone; their decisions come in Lesson 2.
-- Where sources disagree, or a fact comes from one client's job (a price in one proposal), mark it `[ASK]`; it goes into a summary only as their answer says, or as that client's.
-- Pages follow the pattern's shape: frontmatter `type`, `status: draft`, `updated`, `sources`; a summary; a dated `## Timeline` entry citing what they came from. No client's contact details on any page.
-- `index.md` and `log.md` updated: each file that came in, in this step or Step 1, gets its `filed <file> → <pages>` line, and moves out of `inbox/`, so `/check-brain` doesn't later report it as not brought in. Committed where git is installed.
+**Stated, not asked:** Claude Code doesn't prompt for these pages (the folder is in Accept edits, T29); the yes is asked in the conversation, every time, before the write (the pattern's "How tier 2 is held"). `index.md`, `log.md` updated; committed where git is installed.
 
-**Don't:** choose between sources, fill a gap from a guess, or word an answer for them; never say whether a fact is right.
+**Don't:** choose between sources, fill a gap from a guess, word an answer for them, or say whether a fact is right.
 
 **Review:** none.
 
-## Step 3 — Tell me which calls are yours
+## Step 3 — Show me how you write
 
-**Moves on when:** their calls are written into `CLAUDE.md` after a yes; then the review runs, and the step moves on only on "Passed".
+**Moves on when:** `voice.md` holds at least one sample and the learner's lines under "How I write", written after their yes, and they've opened it again (once their lines are written, ask, as a ▶ Your turn: "Ask me to open `voice.md` again, and read 'How I write' there."); then the review runs, and the step moves on only on "Passed".
 
-**Decisions:**
-- Which kinds of call are theirs (asked in the lesson text).
-  - **Tell them first:** some answers change case by case, and no document can settle them; name kinds of call, so I recognise one I haven't met.
+**Decisions** (one at a time):
+- Which pieces of writing come in (asked in the lesson text).
+- Which samples stand for them (the after part's ask).
+  - **Tell them first:** Claude copies what's in them, the good and the bad.
+- How they write, in their own words: asked next, as its own ▶ Your turn, once the samples are settled: "Tell me, in your own words, how you write: something you could check a draft against."
+  - **Tell them first** (in the lesson text): the shop contrast.
 
-**After a "Not yet":** on the pages (M1), go back to Step 2's questions for what it names; on the calls (M2), ask the step's question again. Then the review runs again.
-
-**After:** once the calls are written; then they open `CLAUDE.md` (the after part's ask), and the review runs.
+**After:** once the samples are in `voice.md`.
 
 **Check:**
-- `CLAUDE.md`'s **Calls that are mine** holds their words, replacing "(Not set yet…)", written after a yes.
+- `voice.md` in the page shape, `status: draft`: each sample quoted as it is, footnoted to its file in `sources/`; an empty "How I write" until the learner's lines go in; then their lines, as given.
 
 **Stay on this step if:**
-- The section still reads "(Not set yet…)".
-- "You choose": the calls are theirs; ask again ("Which decisions would you want back before anything goes out?").
-- A rule that can't be applied ("unless it's small"): ask what "small" means.
+- "How I write" is empty (M2).
+- Their only lines can't be checked in a draft ("friendly and professional"): ask what a draft would have to do, or never do, to sound like them. One question, then accept their next answer.
 
-**Stated, not asked:** the calls go under **Calls that are mine**, in their words; Claude Code asks before `CLAUDE.md` is written (T13).
+**Stated, not asked:**
+- Samples only from writing with no client's name or details; a piece that names a client is left out, or the learner removes the name first. Never from `private/`. Quoted as they are: never trimmed into a better sample.
+- **Write no description of their voice,** not even as a suggestion (P6). "Just write it for me": say it's theirs, and ask what they'd want a draft to do, or never do.
+- One piece is enough to start; say a second can come in later.
+- Each change to `voice.md` shown and written after their yes.
 
-**Don't:** suggest a call, or say whether theirs are the right ones. One question to make theirs more specific is fine, after their attempt.
+**Don't:** describe their writing, suggest a line, or say whether their lines are good.
+
+**After a "Not yet":** on the pages (M1), go back to Step 2's questions for what it names; on `voice.md` (M2), ask the "How I write" question again. Then the review runs again.
 
 **Review:** every must-have (M1, M2), following `review.md`. It asks the learner nothing.
 
-## Step 4 — Ask for a piece of your work
+## Step 4 — Ask for an introduction
 
-**Before they run:** just before the step's ask, give in one line each, from the mentor skill's "Where you run": how to open the work session, how to open the result there, and how to come back to this session.
+**Before they run:** in the same message as the step's first ask, give in one line each, from the mentor skill's "Where you run": how to open the work session, how to open or read the result there, and how to come back to this session.
 
-**On return:** when they say the result is in, show the step's text from "Nothing here is graded" (the line after the ask). If the run asked them something back instead of saving, have them answer it there, then come back.
+**On return:** nothing more to show; the ask already said what to look for.
 
-**Moves on when:** they've told you what the run took from their pages, how it handled their call, and anything it got wrong.
+**Moves on when:** they say they've read it, in any words. Nothing is checked (#114).
 
-**Decisions:** none new. The request is theirs, unbriefed.
+**Decisions:** none. The request is theirs, unbriefed.
 
-**Check:**
-- A file in `work/other/` newer than the last change to the brain's pages and `CLAUDE.md` (the log and index change with every run; ignore them).
-- Their account, in their own words.
+**Check:** nothing. The run is theirs to see; it saves nothing unless they ask.
 
-**Stay on this step if:**
-- They asked in this session, or with background, or changed the brain's pages after the run: in the work session, `/clear` and ask again (T24).
-- Nothing saved in `work/other/`: say what `CLAUDE.md` asks of every piece of work, and have them run it again.
+**Stay on this step if:** never. If they asked in this session, or with background, say they can ask again in the work session after `/clear`, and move on whatever they choose.
 
-**If the run doesn't use the brain** (it names no page, or makes a call instead of bringing it back): say what `CLAUDE.md` told it to read; they `/clear` in the work session and ask once more. If it misses again, show the page that held the answer and note it in `course-material/notes-for-authors.md`. The request touches none of their calls: the run still shows the pages at work; the lesson asked for one that does, so ask them to try one. Never graded.
+**Stated, not asked:** the work session stays open for Lesson 2; each later run starts there with `/clear` (T24). If they want to keep the introduction, the work session saves it to `work/other/`.
 
-**Stated, not asked:** the work session stays open for the next lessons; each later run starts there with `/clear` (T24).
+**Don't:** suggest the request, judge the introduction, or hold them over it. If it doesn't sound like them or misses their offer, say Lesson 2 is where a correction goes in so it lasts.
 
-**Don't:** suggest the request, judge the result for them, or run it in this session.
-
-**Review:** none (the lesson's review ran at Step 3). The lesson passes when the review has passed and this step's check passes. Then show "You can now" and "Next" (which says what to have for Lesson 2).
+**Review:** none (the lesson's review ran at Step 3). The lesson passes when the review has passed and this step's check passes. Then show "You can now" and "Next".

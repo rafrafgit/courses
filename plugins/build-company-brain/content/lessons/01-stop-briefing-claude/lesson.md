@@ -4,92 +4,106 @@
 
 ## What you'll get
 
-After this lesson, you ask Claude for a piece of your work in one line, and it comes back built on what your business is: what you sell, your prices, how you work. The calls that are yours, it brings back to you instead of guessing. You'll have your brain's first pages, `company.md` and `offer.md`, and your calls in `CLAUDE.md`, all in your business's folder. You can open any of them; I'll show you how.
+After this lesson, Claude knows what you sell, what you charge and how you write. You ask for an introduction to your business in one line, and you get one you could put on your website, without pasting your offer or describing your tone first.
 
-1. Give me your business, typed or from a document, and read my first drafts.
-2. Bring in past proposals if you have them, and correct the drafts.
-3. Tell me which calls are yours.
-4. Ask for a piece of your work in a second session, where nothing from this lesson is said.
-
-## Before we start
-
-Your company brain is this folder, the one you named after your business: plain notes on your computer that I read before I work. Nothing in it is about your business yet; `CLAUDE.md` holds the rules I follow. Have ready what you'd tell someone about your business, any documents that say it, and one piece of work you'll want done.
+What you'll have are three pages in your business's folder: `company.md`, `offer.md` and `voice.md`. I'll show you how to open them.
 
 ## Step 1 — Give me your business
 
-Think of someone minding your stall for a week. They take your price list, fix what's out of date before opening, and ask you about what isn't on it. I'm in the same spot: your price list may be a year old, your website may promise what you've stopped offering, and I can't tell. I draft only what your material says, and mark every gap `[ASK: …]`. The gaps show you exactly what only you know. So stop briefing the AI every time; start giving it your business once, where every session reads it.
+In this step you give me your business, and I draft its first two pages.
 
-What comes in lands in `inbox/` and, once I've filed it, moves to `sources/`, kept as it came. So keep passwords out, and what changes on its own, like this week's bookings. Client documents come in the next step.
+Claude reads these pages before every quote or reply, so a wrong price here ends up in every quote.
 
-> **▶ Your turn:** Give me your business, with nothing that names a client yet: type what you sell, to whom, at what price and how you work; or tell me in plain words where a document is that says it (your price list in Downloads, say).
+I draft only what your material says, and a price list can be a year old. Wherever I can't tell, I mark a gap `[ASK: …]` for you to fill.
 
-<!-- after -->
-My drafts are in this folder: `company.md` and `offer.md`, each marked as a draft, with my questions marked `[ASK: …]`. You can open any file in your folder and read it; I'll show you how.
+That replaces briefing Claude in every chat: you give Claude your business once, and every new conversation here reads it.
 
-> **▶ Your turn:** Open `company.md` and `offer.md`, and read my drafts there.
+A document with a client's email or phone goes into `private/`, a folder I read but never quote from: I read it once while drafting, and their details stay out of your pages. Whatever comes in stays in the folder.
 
-## Step 2 — Bring in your proposals, and correct me
-
-What you charged one client isn't necessarily your price, and an old proposal can contradict your price list. If I picked one, I'd be guessing, and my guess would read like fact. So where sources disagree, or a figure comes from one client's job, I mark it `[ASK]` and ask you.
-
-A proposal with a client's email or phone goes to `private/`, not `sources/`: I read it, like everything you give me, and never quote it in a page. It's still in the folder. The clients a document names get draft pages in `customers/`. Leave out anything under an NDA. Then I ask my questions, and Claude Code shows you each change before it's written: choose Yes, or No and tell me what's true.
-
-> **▶ Your turn:** If you have past proposals or other documents that name clients, tell me where they are; if not, say so, and I'll go straight to my questions.
+> **▶ Your turn:** Tell me about your business, typed in your own words or by telling me where a document is that says it (your price list in Downloads, say):
+> - what you sell, and to whom;
+> - your prices, or how you price;
+> - how you work.
+>
+> Leave out anything under an NDA, and passwords.
 
 <!-- after -->
-Your brain's first pages are written: `company.md` and `offer.md`. Your answers are kept, as you typed them, in `sources/`. A change at the prompt shows one line; the page shows what your brain now says as a whole.
+My drafts are `company.md` and `offer.md`, in your folder, with my questions marked `[ASK: …]`. You can open any file in your folder and read it; I'll show you how.
 
-> **▶ Your turn:** Open `company.md` and `offer.md` again, read them through, and tell me anything that isn't true.
+If your documents named clients, I've also started a page for each of them in `customers/`.
 
-## Step 3 — Tell me which calls are yours
+> **▶ Your turn:** Ask me to open `company.md` and `offer.md`, and read my drafts there.
 
-Your pages now settle the facts. The calls that are yours should come back to you, as the stall-minder would leave you whether to open on a Sunday. I need to know which calls those are.
+## Step 2 — Fill the gaps, and correct me
 
-I'll write your answer into `CLAUDE.md`, the file I read at the start of every session, and Claude Code will ask you before it's written. Then your pages and calls are reviewed; if the answer is "Not yet", I'll tell you what to change.
+In this step you answer my questions and correct my drafts, until both pages are true.
 
-> **▶ Your turn:** Tell me, in your own words, which kinds of decision you want brought back to you instead of me making them. A piano teacher might keep any refund for a missed lesson.
+These two pages are what every proposal starts from, so this is where you get them right, once.
+
+Some of it only you can settle. What you charged one client isn't always your price, and an old document can disagree with a newer one.
+
+Your pages hold what stays true until you change it. This month's bookings change on their own, so they belong in your booking tool, not here. "Booked about six weeks ahead" says how you work, so it belongs; "booked until March" is out of date by April.
+
+Because these pages say what your business is, I'll show you each change before I write it, with where it came from, and write it only after your yes.
+
+> **▶ Your turn:** Answer the question I'm showing you now. If a price isn't set yet, say how you'll price, or what you're aiming at.
 
 <!-- after -->
-Your calls are in `CLAUDE.md` in this folder, under "Calls that are mine".
+Both pages are written, and your answers are kept as you typed them.
 
-> **▶ Your turn:** Open `CLAUDE.md`, and read your calls there.
+> **▶ Your turn:** Ask me to open `company.md` and `offer.md` again, read them through, and tell me anything that isn't true.
 
-## Step 4 — Ask for a piece of your work
+## Step 3 — Show me how you write
 
-Only a session that never heard this lesson shows what your brain does on its own. This conversation watched you build it, so it knows too much to be a fair test.
+In this step you give me some of your own writing, and say in your own words how you write.
 
-So from now on there are two sessions in this folder. This one is your lesson: the lesson, and commands like `/bring-in`, happen here. A second one, your work session, is only for runs; I'll show you how to open it. Where the work reaches a call of yours, it's marked for you rather than decided. The result is saved in `work/other/`.
+Claude imitates a sample closely, so your samples are what make Claude's drafts sound like you rather than like every other AI text, and writing you'd happily sign works best. I'll quote it exactly as it is, which is why it can't have a client's name or details in it.
 
-> **▶ Your turn:** Open your work session, then ask it for a piece of your work in one line, one that touches a call you named. When the result is in, come back here and tell me.
+I'll put your samples in `voice.md` and leave the "How I write" part empty, because that part is yours to write.
 
-Nothing here is graded: you're the reviewer now. Open the result in the work session. Look for the facts it took from your pages, the pages it names, how it handled your call, and anything it states that your brain doesn't have. Keep the work session open for the next lessons.
+> **▶ Your turn:** Give me two or three pieces of your own writing about your business, such as your website's text or an email you sent. Tell me where each one is, or paste it in.
 
-> **▶ Your turn:** Tell me what the result took from your pages, how it handled your call, and anything it got wrong.
+<!-- after -->
+Your samples are in `voice.md`, and "How I write" is still empty. What goes there is something you could check a draft against. Think of a shop: "friendly service" fits every shop on the street, but "we greet you by name and never push the extras" is one shop's, and you can tell whether they did it.
+
+> **▶ Your turn:** Ask me to open `voice.md`, read your samples, and tell me which of them sound like you at your best.
+
+## Step 4 — Ask for an introduction
+
+In this step you ask Claude for an introduction to your business, and see what your pages make of it.
+
+You get a short introduction you can actually use, on your website, say, or in an email to a new contact. And because the work session hasn't heard any of this lesson, you see what your folder does on its own.
+
+That's what your work session is for: a second conversation with Claude in this same folder. I'll show you how to open it. It stays open for Lesson 2, which runs there too.
+
+If it quotes your prices and sounds like your samples, that's your pages at work. I won't check it: the introduction is yours, and Claude will save it if you ask.
+
+> **▶ Your turn:** Open your work session, ask Claude there in one line for a short introduction to your business, and read it. Then come back here and tell me you've read it.
 
 ## You can now
 
-You can ask Claude for a piece of your work in one line and get it back built on your business, with the calls that are yours brought back to you. Your brain's first pages, `company.md` and `offer.md`, draft pages for clients your documents named, and your calls in `CLAUDE.md` are in your business's folder; the run's result is in `work/other/`. You can open any of them whenever you like.
+You can now ask Claude, in one line, for writing about your business, and it comes back with your offer and in your voice. Your pages are in your business's folder: `company.md`, `offer.md` and `voice.md`, with draft pages for any clients your documents named in `customers/`. Keep your work session open for Lesson 2.
 
 ## Next
 
-In Lesson 2 you bring in a real change and a client's material, and I keep the brain current. Have ready one real change, recent or coming, and one client's material not yet brought in: a past proposal, an enquiry, or notes on the work. With no clients yet, a prospect's enquiry or notes on the kind of client you're after.
+In Lesson 2 you turn the writing you do again and again into a command of your own, so it takes one line. Have two real pieces of it ready, past ones or ones coming up. If you've just started, two posts you mean to write, or replies to two questions you expect, will do.
 
 ## Reference: how it's checked
 
 ### Reviews
 
-When your brain's first pages and your calls are written, at the end of Step 3, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Once it passes, you run the test in Step 4, which is yours to see: nothing in it is graded. Then the lesson is done.
+When your three pages are written, at the end of Step 3, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Once it passes, you try your pages out in Step 4. That part is yours to see: nothing in it is checked.
 
 ### How it's checked
 
-The reviewer reads only two things in your brain: the summaries at the top of `company.md` and `offer.md` (the dated history below them isn't judged), and the calls section of `CLAUDE.md`. It doesn't open your documents or judge your business, which documents you brought, or the run. It judges whether your brain holds what this lesson asks of you, specifically enough to work.
+The reviewer reads the top of `company.md` and `offer.md`, and all of `voice.md`. It doesn't open your documents, and it doesn't judge your business or the introduction. It checks that your pages hold what this lesson asks, specifically enough for Claude to write from.
 
 **Must-haves** (all needed to pass):
 
-1. Your pages say what you sell, to whom, at what price (or how you price, even "not set yet" with what you're aiming at) and how the work is done, with no gap left open and nothing that changes on its own, like bookings. (Step 2)
-2. Your `CLAUDE.md` names the kinds of call I bring back to you instead of making, specific enough to tell whether a new call is one. (Step 3)
+1. The top of your pages says what you sell, to whom, at what price (or how you price, even "not set yet" with what you're aiming at), and how the work is done. No gap is left open, and nothing changes on its own, like bookings. (Step 2)
+2. Your `voice.md` holds at least one sample of your own writing, and at least one thing about how you write that someone could check in a draft. (Step 3)
 
 **Nice-to-haves** (not needed to pass, but you'll get feedback on them):
 
-- Each call you keep says what you want brought with it (the options, what it would cost, who's waiting).
-- Your brain says where the business is going: a goal, and by when.
+- `voice.md` says something you never do, as well as what you do.
+- Your pages say who you don't work for, or what you don't offer.
