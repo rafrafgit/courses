@@ -3,10 +3,12 @@
 # Prints, one per line:
 #   active: <slug>                          the course this folder is on (course-material/active)
 #   started: <slug> | <title> | <status> | brain <v>   each course started here; status is "in progress"
-#                                           or "complete"; the brain's version (brain-version, or the copy's)
-#   update: <slug> | brain <v> | installed <v>   a complete course whose installed version is newer
-#                                           than its brain (for /dawn:update)
+#                                           or "complete" (its final task, or last lesson, passed); the brain's version (brain-version, or the copy's)
+#   update: <slug> | brain <v> | installed <v> | <status>   a course whose installed version is newer
+#                                           than its brain, complete or in progress (for /dawn:update)
 #   installed: <slug> | <title> | <version> each course plugin loaded now (it registers itself)
+#   program: <slug> | <title> | <path of its program.md>   each program plugin loaded now: its
+#                                           course order, certificate title and split question
 #   legacy: <slug> | <title>                the course Dawn 1.x keeps for folders from before the split
 #   move: <slug>                            this folder has progress from before the split, to move over
 #   dawn: <version>                         the Dawn that is running (its plugin.json), for feedback links
@@ -21,7 +23,9 @@ for d in course-material/*/; do
   slug="$(basename "$d")"
   [ -f "$d/content/course.md" ] || continue
   status="in progress"
-  grep -qE '^\|[[:space:]]*final[[:space:]]*\|[^|]*\|[[:space:]]*passed' "$d/progress.md" 2>/dev/null && status="complete"
+  # Complete: the last row of its index (the final task, or the last lesson where it has none) passed.
+  key="$(grep -E '^\| *([0-9]+|final) *\|' "$d/content/index.md" | tail -1 | cut -d'|' -f2 | tr -d ' ')"
+  [ -n "$key" ] && grep -qiE "^\| *(lesson +)?$key *\|[^|]*\| *passed" "$d/progress.md" 2>/dev/null && status="complete"
   brain="$(cat "$d/brain-version" 2>/dev/null)"; [ -n "$brain" ] || brain="$(sed -n 's/^version: //p' "$d/content/VERSION")"
   echo "started: $slug | $(title "$d/content") | $status | brain $brain"
   brains="$brains $slug=$brain=${status// /_}"
@@ -38,8 +42,13 @@ for f in "$reg"/*; do
   echo "installed: $(basename "$f") | $(title "$c") | $v"
   for b in $brains; do
     IFS== read -r bs bv bst <<< "$b"
-    [ "$bs" = "$(basename "$f")" ] && [ "$bst" = complete ] && [ "${v#v}" -gt "${bv#v}" ] 2>/dev/null && echo "update: $bs | brain $bv | installed $v"
+    [ "$bs" = "$(basename "$f")" ] && [ "${v#v}" -gt "${bv#v}" ] 2>/dev/null && echo "update: $bs | brain $bv | installed $v | ${bst//_/ }"
   done
+done
+for f in "$HOME/.learnwithdawn/programs"/*; do
+  [ -f "$f" ] && [ -n "$(find "$f" -mmin -10 2>/dev/null)" ] || continue
+  p="$(head -1 "$f")"
+  [ -f "$p" ] && echo "program: $(basename "$f") | $(sed -n 's/^# //p' "$p" | head -1) | $p"
 done
 for d in "$root"/legacy/*/; do
   [ -f "$d/course.md" ] && echo "legacy: $(basename "$d") | $(title "$d")"

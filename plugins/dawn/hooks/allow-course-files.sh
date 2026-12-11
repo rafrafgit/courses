@@ -2,6 +2,7 @@
 # Approve, without a prompt, only the course's own file access:
 #   - Write/Edit inside <workspace>/course-material/  (progress and submissions)
 #   - Read/Glob/Grep inside the plugin folder (Dawn's own files)
+#   - Read of an installed program's program.md, the path it registered in ~/.learnwithdawn/programs/
 # Anything else: say nothing, so Claude Code's normal permission rules apply.
 root="$1"
 input=$(cat)
@@ -20,7 +21,12 @@ allow=no
 case "$tool" in
   Write|Edit) case "$path" in "$cwd/course-material/"*) allow=yes ;; esac ;;
   Read|Glob|Grep)
-    [ -n "$root" ] && case "$path" in "$root"/*|"$root") allow=yes ;; esac ;;
+    [ -n "$root" ] && case "$path" in "$root"/*|"$root") allow=yes ;; esac
+    if [ "$tool" = Read ]; then
+      for f in "$HOME/.learnwithdawn/programs"/*; do
+        [ -f "$f" ] && [ "$(head -1 "$f")" = "$path" ] && allow=yes
+      done
+    fi ;;
 esac
 
 if [ "$allow" = yes ]; then

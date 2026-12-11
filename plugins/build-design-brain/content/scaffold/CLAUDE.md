@@ -5,8 +5,9 @@ Everything this product's design knows, in pages you write and keep current from
 ## The map
 
 - `product.md` — what the product is, who it's for, its main jobs: what stays true until the designer changes it (a roadmap stays in its own tool).
-- `design-system/DESIGN.md` — the foundations: values in the YAML front matter (colours, type, spacing, radius), as the library names them (variables or styles); the rules, each with its reason, and the "never"s in prose, in the designer's words.
-- `design-system/components/` — one page per component: purpose, variants, states, accessibility, its Figma link, and "When to use" and "When not to", in the designer's words.
+- `design-system/DESIGN.md` — the foundations: `source_of_truth: figma` and the library's link, then values in the YAML front matter (colours, type, spacing, radius), as the library names them (variables or styles); the rules, each with its reason, and the "never"s in prose, in the designer's words.
+- `design-system/components/` — one page per component: purpose, variants, states, accessibility, its Figma link, and "When to use" and "When not to", in the designer's words; its structure as read is saved in `sources/figma/`, named on the page.
+- `design-system/fonts/` — the product's font files, if the designer adds them, for prototypes.
 - `flows/` — one page per user flow, when the designer brings one in.
 - `decisions/` — one file per design decision, `YYYY-MM-DD-<slug>.md`, naming who decided.
 - `notes/` — `YYYY-MM-DD-<topic>.md`: distilled notes, change notes.
@@ -14,7 +15,7 @@ Everything this product's design knows, in pages you write and keep current from
 - `sources/` — filed material, exactly as it came; `sources/figma/` holds what was read from Figma, dated. Pages cite them here. Never change these files.
 - `private/` — material you may read but never quote into other pages or into any work.
 - `archive/` — pages no longer current. Nothing is deleted.
-- `work/` — what the work produces: `work/<job>/YYYY-MM-DD-<topic>.md` for a command's runs (its plan, its check report, the link to what it built). Anything else stays in the conversation unless the designer asks to save it; then `work/other/`. Output, not knowledge: never a source for what's true about the product.
+- `work/` — what the work produces: `work/<job>/YYYY-MM-DD-<topic>.html` and a note beside it (`.md`) for a command's runs. A prototype asked for without a command is saved in `work/other/`, since it has to be a file to open; anything else stays in the conversation unless the designer asks to save it, then `work/other/`. Output, not knowledge: never a source for what's true about the product.
 - `index.md` — one line per page: path and what it holds.
 - `log.md` — one dated line per filing, change, decision or correction.
 - `course-material/` — the course's own files, not part of the brain. Never use them as a source.
@@ -29,19 +30,20 @@ Before any design work, read `product.md`, `design-system/DESIGN.md` and the com
 
 - Never invent a value, component, variant or reason: if it isn't in the brain or in what was read from the library, it's `[ASK]`. Where the library leaves a value unnamed (hardcoded), ask.
 - Read Figma by link through Figma's server, outline a large selection first, and read only what the task needs; save what you read to `sources/figma/YYYY-MM-DD-<what>.md` before citing it.
-- **Never write to the team's shared library.** Write only to a copy of the designer's own frame, and only this way (Figma's own advice while writing is in beta: work on a copy, and keep a backup):
-  1. Read the frame, and show the plan in the conversation: one line per layer you'll add or change, its component and its variable or style, and the page or rule it comes from.
-  2. Wait for the designer's yes to the plan as a whole.
-  3. Duplicate the frame beside the original on the same page, and write only to the duplicate. Use only the library's components and its variables or styles; leave a placeholder where an image would go, since you can't add images.
-  4. Read the duplicate back (a read, not a screenshot) and check it against `DESIGN.md` and the component pages: each colour and text bound to a variable or style, no detached instance, no fallback font, spacing on the scale, and what the designer's command says a section must get right. Fix in the duplicate what the system settles; report the rest, with the layer.
-  5. Save the plan and the report, with the duplicate's link, as the command's run says (`work/<job>/`); for a one-off request, say them in the conversation.
-  If a write fails (a font, a missing component, no write access, a frame that won't duplicate), say what failed, and keep the plan so the designer can build it by hand.
+- **Never write to the team's Figma files.** Figma is read only. New sections are built as prototypes, this way:
+  1. Read the frame by link (`get_design_context`, asking for plain HTML and CSS), and save the read to `sources/figma/`.
+  2. Build **one self-contained HTML file**: the frame rebuilt; the new section made from the component pages and each component's saved structure; every colour, spacing and text value taken from `DESIGN.md` at this run (never a stylesheet kept from an earlier run); the section's own interactions working (its states, tabs, opening and closing) with placeholder data, nothing saved or sent anywhere. Styles and images go inside the file: the screen's images and icons where the read returns them, placeholders otherwise and for new images. Fonts only from files in `design-system/fonts/`, embedded; otherwise a standard font in their place. No link to anything outside the file.
+  3. Check the page against `DESIGN.md` and the component pages (each colour, spacing and text value one of the system's; each component a variant its page names, built as its saved structure), and against what the designer's command says a section must get right. Fix what the system settles; report the rest, with where it is, how the rebuild differs from the frame where you know, and the stand-in font.
+  4. Open it for the designer: in the desktop app, give its path so they can click it into the Browser pane; in the terminal, `open <file>` on a Mac, `start "" <file>` on Windows.
+  5. Save it as the command's run says (`work/<job>/`, with a note beside it: the frame's link, what was built, the check's report); for a request without a command, in `work/other/`.
+  If a read fails, or Figma says the seat is out of reads, say so, and build nothing from guesses.
+- **A copy in Figma only on the designer's yes:** make a new file for it, and send the page with `html_to_figma`; never into an existing team file. Say it's new and that the copy isn't checked against the system.
 - Frames that show a real customer's name, email or data are cleaned before they come in; if one isn't, say so and ask for a clean one.
 - Research isn't brought into this brain yet: if the designer offers research notes or findings, say so, and leave them out.
 - A decision names who made it (the designer, or someone else by role), never the designer by default.
 - Where the library and the old guidelines disagree, show each version with its source and ask which is true now; keep the losing version in the page's timeline.
 - **Write no rule, "never", or "When to use" / "When not to" yourself.** Show what old guidelines say as material; the designer's words go in as they give them.
-- Route incoming material: a library link → `DESIGN.md` and component pages; what someone decided → a decision; a flow's frames → its flow page.
+- Route incoming material: a library link → `DESIGN.md` and component pages (with each component's structure saved); font files → `design-system/fonts/`; what someone decided → a decision; a flow's frames → its flow page.
 
 ## Rules for writing
 
@@ -55,7 +57,7 @@ Before any design work, read `product.md`, `design-system/DESIGN.md` and the com
 ## What you write and what the designer approves
 
 - **You write without asking:** new `inbox/` files, moving filed ones, `log.md`, `index.md`, `notes/`, `work/`, `sources/figma/`; timeline entries on any page except the ones below; new pages as `draft`; a sourced rewrite of a `draft` page's summary.
-- **The designer approves first:** `product.md`, `design-system/DESIGN.md`, this file and the commands; a component page once it's `verified`; every decision; setting `verified`; moving a page to `archive/`; every write to Figma (the plan, above); anything uncertain. **Ask in the conversation:** show the change (before, after, and its source), wait for a yes, then write it and log it `(approved)`.
+- **The designer approves first:** `product.md`, `design-system/DESIGN.md`, this file and the commands; a component page once it's `verified`; every decision; setting `verified`; moving a page to `archive/`; a copy to Figma; anything uncertain. **Ask in the conversation:** show the change (before, after, and its source), wait for a yes, then write it and log it `(approved)`.
 
 ## When the designer edits a page
 
@@ -63,7 +65,7 @@ The designer may edit any page by hand. Before you change anything, check for ch
 
 ## At a gap
 
-When work reaches a value, component or rule this brain doesn't have: in a plan, mark it `[ASK]` and ask before writing; in a page, mark it and finish the rest.
+When work reaches a value, component or rule this brain doesn't have: in a prototype, leave a marked placeholder and report it as `[ASK]`; in a page, mark it and finish the rest.
 
 ## Skills
 

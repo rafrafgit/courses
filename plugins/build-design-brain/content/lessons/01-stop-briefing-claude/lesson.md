@@ -4,17 +4,17 @@
 
 ## What you'll get
 
-After this lesson, you ask for a section of a screen in plain words, and Claude builds it in a copy of your frame in Figma, from your own components, without you pasting any guidelines first. That works because Claude knows your design system: its values, its rules, and the components that section needs.
+After this lesson, you ask for a section of a screen in plain words, without pasting any guidelines first. Claude builds a working prototype: the screen you point it at, rebuilt as a web page you can try in your browser, with the new section added in your system's colours, spacing and components. That works because Claude knows your design system: its values, its rules, and the components that section needs.
 
-You'll have three kinds of page in your product's folder: `product.md`, `design-system/DESIGN.md`, and a page for each of those components. The section will be in your Figma file, beside the frame you named.
+You'll have three kinds of file in your product's folder: `product.md`, `design-system/DESIGN.md`, and a file for each of those components. The prototype will be in your folder too.
 
 ## Step 1 — Tell me about your product
 
 In this step you tell me what your product is, and I draft its page.
 
-You describe your product once, and every new conversation with Claude in this folder reads it, so you stop briefing Claude in every chat. That's also why a wrong line here would go into every section Claude builds.
+You describe your product once, and every new conversation with Claude in this folder reads it, so you stop briefing Claude in every chat. That's also why a wrong line here would go into every prototype Claude builds.
 
-I draft only what your material says. Wherever it doesn't say, I mark a gap `[ASK: …]` for you to fill, because those gaps are what only you know. I read a document once to draft from it, and the page keeps only what it needs.
+I draft only what your material says. Wherever it doesn't say, I mark a gap `[ASK: …]` for you to fill, because those gaps are what only you know. I read a document once to draft from it. The page keeps only what's true about your product, not the document itself.
 
 > **▶ Your turn:** Tell me what your product is, who it's for and what people mainly do in it. Type it in your own words, or tell me where a document is that says it, such as a PDF in Downloads. Bring in only what your employer has cleared for use with Claude, and nothing with customers' names or data in it.
 
@@ -29,7 +29,7 @@ The page holds what stays true about your product until you change it. Your road
 
 In this step you give me your Figma library, and I bring its values into `DESIGN.md`.
 
-Claude builds from the values in this page. With your library's values here, a section Claude builds uses only the colours and spacing your system has. I take them as your library names them: its variables, or its colour and text styles if that's what your team uses.
+Claude builds from the values in this page. With your library's values here, a prototype Claude builds uses only the colours and spacing your system has. I take them as your library names them: its variables, or its colour and text styles if that's what your team uses.
 
 If you have old guidelines too, they may disagree with the library. The library may be newer, or the guidelines may hold a value the library never got, and only you know which is true today.
 
@@ -61,44 +61,51 @@ Your rules are in `DESIGN.md`, below its values, as you said them.
 
 ## Step 4 — Describe a component
 
-In this step you give a page to the component your first section relies on most, and say when to use it.
+In this step I draft a page for the component your first section relies on most, and you finish it.
 
 The library shows what a component is, but not when to reach for it. With a page that says both, the section you ask for next uses the component as you'd use it. A component without a page is still read from the library, just without your guidance.
 
-I draft the page from what the library holds about the component. The parts called "When to use" and "When not to" stay empty for you, and they work the way your rules do: someone could check a screen against them.
+I draft the page from what the library holds about the component. "When to use" and "When not to" are left for you, and they work the way your rules do: someone could check a screen against them.
 
-> **▶ Your turn:** Tell me which component the section you'd hand Claude first relies on most, such as a card or a form field. That's the section you named before we started.
+> **▶ Your turn:** Tell me which component your first section relies on most, such as a card or a form field.
 
 <!-- after -->
-The page is in `design-system/components/`, named after the component, with "When to use" and "When not to" left empty.
+The page is in `design-system/components/`, named after the component. My questions are marked `[ASK: …]`, and "When to use" and "When not to" are yours to write.
 
-> **▶ Your turn:** Ask me to open your component's page and read it. Then tell me, in your own words, when to use the component and when to use something else instead.
+Once you've checked the page against your library and said it's right, I mark it as checked. After that, I ask you before changing it.
+
+> **▶ Your turn:** Ask me to open the page and read it. Answer my questions, tell me in your own words when to use the component and when to use something else, and check the rest against your library before you tell me it's right.
 
 ## Step 5 — Ask for your first section
 
 In this step you ask Claude for your first section, and see what your pages make of it.
 
-You'll do it in your work session: a second conversation with Claude in this same folder, which I'll show you how to open. It stays open for Lesson 2. Typing `/clear` there first makes Claude forget anything said before, so you see what your pages do on their own. Your pages stay as they are.
+You'll get a working prototype: your screen rebuilt as a web page, with the new section added in your system's values. Its buttons and tabs work, and so do its states, with made-up data. You see what your pages do on their own, before you've drawn anything.
 
-Claude shows its plan first, and the folder's rules have it write nothing until you say yes. Then it writes only to a copy of your frame, beside the original. Claude can't add images, so it leaves placeholders where they'd go.
+You'll do it in your work session: a second conversation with Claude in this same folder, which I'll show you how to open. It knows nothing from our conversation, only what's in your folder. It stays open for Lesson 2.
 
-If the write fails, Claude keeps the plan, and you can build the section from that yourself. I won't check the section: it's yours to judge.
+Claude reads the frame you point it at and keeps a copy of what it read in your folder. So pick a frame that shows no real customer data. The prototype uses a standard font in place of yours. If you'd like your own, your font files can go in `design-system/fonts/` first.
 
-> **▶ Your turn:** Open your work session, type `/clear`, and ask Claude in plain words for the section you named in Step 4, with the link to the frame it goes in. Pick a frame with no real customer data in it, and keep a backup of the file until you trust this, as Figma advises. If Claude Code asks whether Claude may write to Figma, allow it this once. When the section is in Figma, look at it there, then come back here and tell me you've seen it.
+> **▶ Your turn:** Open your work session and ask Claude in plain words for your first section, with the link to its frame. Try the prototype when it opens, then come back here and tell me you've seen it.
+
+<!-- after -->
+Your prototype is in `work/other/`, with Claude's report in the work session. It's yours to judge: I won't check it.
+
+> **▶ Your turn:** Tell me if anything in it surprised you, or say "next" to finish the lesson.
 
 ## You can now
 
-You've asked Claude for a section in plain words, and it built it from your own components in a copy of your frame. Your pages are in your product's folder: `product.md`, `design-system/DESIGN.md` and your component page in `design-system/components/`.
+You've asked Claude for a section in plain words, and it built it as a working prototype from your system. Your pages are in your product's folder: `product.md`, `design-system/DESIGN.md` and your component page in `design-system/components/`. The prototype is in `work/other/`, and your work session stays open for Lesson 2.
 
 ## Next
 
-In Lesson 2 the section you'd build by hand each week becomes one line: a command of your own, corrected once so the fix lasts. Have two more sections in mind, on screens you're working on, with no real customer data in the frames.
+In Lesson 2 the section you'd draw by hand each week becomes one line: a command of your own, corrected once so the fix lasts. Have two more sections in mind, on screens you're working on, with no real customer data in the frames.
 
 ## Reference: how it's checked
 
 ### Reviews
 
-When your pages are written and your component pages checked, at the end of Step 4, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Once it passes, you try your folder out in Step 5. That part is yours to see: nothing in it is checked.
+When your pages are written and your component pages checked, at the end of Step 4, a separate reviewer that wasn't part of our conversation reads them. If it says "Not yet", you change what it names, and I have it checked again. Once it passes, you try your folder out in Step 5. The prototype is yours to see: nothing in it is checked.
 
 ### How it's checked
 

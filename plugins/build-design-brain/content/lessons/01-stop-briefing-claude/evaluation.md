@@ -4,7 +4,7 @@ For the reviewer only. It collects the evidence itself and judges it. The learne
 
 **What this lesson tests:** that the learner has put their product and its design system into the folder, deciding what's true from Claude's drafts, writing the rules in their own words, and checking component pages against the library, so a new session can write from them without a briefing. On the learner's own material: there are no known answers.
 
-**Judge on the right version:** the files as they are when the review runs, at the end of Step 4. Step 5's section, in Figma, is never judged.
+**Judge on the right version:** the files as they are when the review runs, at the end of Step 4. Step 5's prototype is never judged.
 
 ## Evidence to collect
 
@@ -16,7 +16,7 @@ Every item is a file in the workspace. **Never open or quote a file in `inbox/`,
 
 - **E1 — `product.md`:** the front matter and the summary above `## Timeline`. Missing: M1 fails.
 - **E2 — `design-system/DESIGN.md`:** the front matter and the prose above `## Timeline`. Missing: M2 fails.
-- **E3 — `design-system/components/*.md`:** each page, whole. None: M3 fails.
+- **E3 — `design-system/components/*.md`:** each page, above its `## Timeline`. None: M3 fails.
 
 When asking the learner questions: this review asks none.
 
@@ -33,16 +33,16 @@ You can't know whether the values match the library, whether the product descrip
 - **Feedback on fail:** name which of the three is missing or vague, and say to tell the mentor what's true now.
 
 ### M2 — The system's values and rules
-- **Passes if:** `DESIGN.md` holds values (in its front matter or as a list), at least one rule with its reason, and at least one prohibition ("never…", or any wording that forbids a use: "red is reserved for errors"), each something someone could check on a screen, and no `[ASK` in its prose.
-- **Fails if:** no values (every value still `[ASK: value]` counts as none); no rule with a reason; no prohibition; the rules can't be checked on a screen ("keep it clean", "keep spacing consistent, because it looks polished"); or an `[ASK` remains in the prose.
+- **Passes if:** `DESIGN.md` holds values (in its front matter or as a list), at least one rule with its reason, and at least one prohibition ("never…", or any wording that forbids a use: "red is reserved for errors"), each something someone could check on a screen, and no `[ASK` anywhere above its `## Timeline` (values or prose).
+- **Fails if:** no values (every value still `[ASK: value]` counts as none); no rule with a reason; no prohibition; the rules can't be checked on a screen ("keep it clean", "keep spacing consistent, because it looks polished"); or an `[ASK` remains above its `## Timeline`.
 - **Borderline:**
   - A rule with its reason, and a "never" without one: **passes** (the reason is asked of a rule, not a "never").
   - Values with `[ASK: value]` left in the front matter: **fails** (a gap left open; the learner types a value the library doesn't name).
 - **Feedback on fail:** ask what a screen would have to do, or never do, to fit the system, and why; say to put it as something they could spot on a screen.
 
 ### M3 — When to use a component, and when not
-- **Passes if:** at least one page in `design-system/components/` says when to use the component and when to use something else instead, in sentences someone could check on a screen ("for the one main action on a screen"; "not for navigation: use a link"), with no `[ASK` anywhere on that page. Claude writes neither part (the mentor's requirement), so the words are the learner's.
-- **Fails if:** no page says both; either part can't be checked ("when appropriate", "for important actions"); or an `[ASK` remains on the page.
+- **Passes if:** at least one page in `design-system/components/` says when to use the component and when to use something else instead, in sentences someone could check on a screen ("for the one main action on a screen"; "not for navigation: use a link"; "not inside table rows: too tall for the row"; naming the alternative isn't required), with no `[ASK` on that page above its `## Timeline`. Claude writes neither part (the mentor's requirement), so the words are the learner's.
+- **Fails if:** no page says both; either part can't be checked ("when appropriate", "for important actions"); or an `[ASK` remains on the page above its `## Timeline`.
 - **Borderline:**
   - "When not: when another component fits better": **fails** (not checkable).
   - Two pages, one complete and one still `draft` with gaps: **passes** (one is enough; the draft isn't judged).

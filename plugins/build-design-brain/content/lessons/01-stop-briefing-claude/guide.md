@@ -97,12 +97,12 @@ Say nothing about the set-up before Step 1 (#116): the scaffold is in place, and
 - When to use it, and when to use something else instead, in their words.
   - **Tell them first** (in the lesson text): something someone could check on a screen, like their rules.
 - The page as right, after checking it against the library.
-  - **Tell them first** (in the lesson text): once checked, Claude asks before changing it.
+  - **Tell them first** (in the after part): once checked, Claude asks before changing it.
 
-**After:** once the page is drafted. Once their "When to use" and "When not to" are written, ask them, in your own words, to check the page against their library and tell you when it's right, because from then on you ask before changing it.
+**After:** once the page is drafted (the after part asks them to answer the gaps, write "When to use" and "When not to", and check the page against the library; it says the "tell them first" for checking).
 
 **Check:**
-- Each component they named confirmed in the library; its page drafted from the library (purpose, variants, states, accessibility notes, the Figma link), every gap `[ASK]`, "When to use" and "When not to" left empty for them.
+- Each component they named confirmed in the library; its page drafted from the library (purpose, variants, states, accessibility notes, the Figma link), every gap `[ASK]`, "When to use" and "When not to" marked `[ASK: yours to write]`; each component's structure read with `get_design_context` in plain HTML and CSS (T23) and saved to `sources/figma/`, for prototypes to build from.
 - After their words and their check: no `[ASK]` on the page; `status: verified` set only after they said it's right.
 
 **Stay on this step if:**
@@ -118,20 +118,20 @@ Say nothing about the set-up before Step 1 (#116): the scaffold is in place, and
 
 ## Step 5 — Ask for your first section
 
-**Moves on when:** the learner says they've seen the section in Figma (or, after a failed write, the plan). Nothing about the section is checked (#114).
+**Moves on when:** the learner says they've seen the prototype, then answers the after part's ask (anything, or "next"). Nothing about the prototype is checked (#114).
 
-**Decisions:**
-- The plan, yes or no (in the work session, to Claude there).
-  - **Tell them first** (in the lesson text): nothing is written until they say yes, and only to a copy; keep a backup until they trust it.
+**On return:** show the step's after part, word for word (where it's kept), and wait for its ask.
+
+**Decisions:** none.
 
 **Check:** none. The run is the learner's to see.
 
 **Stated, not asked:**
-- The work session: a second conversation in this folder; give the how for their surface once, right after "I'll show you how to open" (the mentor skill's "Where you run"). It stays open for Lesson 2.
-- The Figma write prompt comes in the work session, where you aren't: the lesson's ask covers it conditionally ("If Claude Code asks…", T17).
-- A write that fails (a font that won't load, a missing component, no write access on their seat, a frame that won't duplicate): Claude there reports it and keeps the plan; they can ask again, or build it by hand from the plan. Never hold them over it; note it for the authors.
-- If they come back saying it doesn't look right: say Lesson 2 is where a correction goes in so it lasts.
+- The work session: a second conversation in this folder; give the how for their surface once, right after "I'll show you how to open" (the mentor skill's "Where you run"). It starts empty, so no `/clear` this time. It stays open for Lesson 2.
+- In the work session, Claude follows the folder's rules: reads the frame, builds one self-contained page in `work/other/` (the frame rebuilt, the section from the component pages and their saved structure, styles from `DESIGN.md`, the section's interactions working with placeholder data), checks it, opens it (in the app it gives the path for the learner to click into the Browser pane; in the terminal `open` on a Mac, `start ""` on Windows: T26, `SPEC.md`'s "Opening a file"), and reports what didn't match, how the rebuild differs from the frame where it knows, and the stand-in font.
+- If Claude Code asks before a Figma read tool runs there, the scaffold's allow rules should spare it (T17, to verify in a run); a read that fails or a seat out of reads (T22): Claude there says so; they can try later or describe the frame in words. Never hold them over it; note it for the authors.
+- If they say it surprised them or doesn't look right: say Lesson 2 is where a correction goes in so it lasts.
 
-**Don't:** ask what they thought of the section, judge it, or ask whether a file was saved.
+**Don't:** judge the prototype, or ask whether a file was saved.
 
-**Review:** done at Step 4. The lesson passes when the review has passed and the learner says they've seen the section.
+**Review:** done at Step 4. The lesson passes when the review has passed and the learner has answered Step 5's after part.
