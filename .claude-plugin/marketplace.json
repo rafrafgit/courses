@@ -11,11 +11,6 @@
       "description": "Dawn, your mentor in Claude Code. She comes with each course: add a course, not Dawn."
     },
     {
-      "name": "build-company-brain",
-      "source": "./plugins/build-company-brain",
-      "description": "Build a company brain for your business. Set up the folder that holds your business, so Claude Code writes like you without being briefed. A course taught by Dawn, your mentor in Claude Code."
-    },
-    {
       "name": "build-design-brain",
       "source": "./plugins/build-design-brain",
       "description": "Build a design brain for your product. Set up the folder that holds your product's design, so Claude Code builds new sections as working prototypes from your components and rules, without being briefed. A course taught by Dawn, your mentor in Claude Code."
