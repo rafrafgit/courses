@@ -28,6 +28,7 @@ Every sentence a learner reads follows these rules, whoever wrote it: `course.md
 - **A term is explained the first time it's used, or not used.** "Call", "setup", "the brain", `sources/`: if the learner hasn't met it, say what it is in plain words, or say the plain words instead.
 - **No metaphor** unless every part of it maps onto what happens. One that half fits costs more than it explains.
 - **Call Claude "Claude",** never "Claude Code" and never "it". Claude Code is named only where the learner must find the app or a setting by that name.
+- **What the learner builds for a recurring job is a skill,** the word Claude Code shows them, never a "command", a "specialist" or a "workflow". Typing it is "type `/` and its name" (#132).
 - **Plain verbs.** "I write it", not "it lands"; "you decide", not "the call is yours".
 
 ## What to show

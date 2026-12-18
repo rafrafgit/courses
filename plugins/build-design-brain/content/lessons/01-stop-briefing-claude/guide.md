@@ -38,28 +38,30 @@ Say nothing about the set-up before Step 1 (#116): the scaffold is in place, and
 
 ## Step 2 — Give me your library
 
-**Moves on when:** `DESIGN.md`'s front matter has no `[ASK]`, every disagreement is settled in `log.md`, and the learner has opened `DESIGN.md` and says the values are right.
+**Moves on when:** the source-of-truth decision has a source and a `decided_by` for each of the four kinds, `DESIGN.md`'s front matter and each semantic colour's meaning have no `[ASK]`, and the learner has opened both files and says they're right.
 
-**Decisions:**
-- Which version wins, where the guidelines and the library disagree.
-  - **Tell them first** (in the lesson text): the library may be newer, or the guidelines may hold a value the library never got; only they know.
-- A value the library doesn't name (hardcoded): what it is.
+**Order:** take the library's link (the lesson's ask) and read it (the foundations frame first). Before drafting anything, ask the four kinds, one at a time. Then draft the decision page and `DESIGN.md`, and show the after part.
 
-**After:** once the values are written.
-
-**Check:**
-- What was read from Figma is saved to `sources/figma/YYYY-MM-DD-<what>.md` before it's cited; values in the front matter as the library names them (variables or styles), each footnoted.
-- Each disagreement shown with both sources, and settled by them in `log.md`; the losing version in the timeline.
-
-**Stay on this step if:**
-- An `[ASK]` is left in the front matter (must-have 2).
+**Decisions** (the learner's; one at a time, never propose):
+1. Where each of the four kinds is true, and who decided: tokens (colour, type, spacing); how components look; which components exist and how they behave; names and props. Ask each as a question ("Where do your colours, type and spacing live today, and who decides when they change?").
+   - **Tell them first** (once, before the first): often it isn't your call, so record who decides; where nobody has, your working answer and who should confirm it. A fact with two homes and no named winner means Claude follows whichever it read last. For a working answer: keep a fact where changing it costs most, and let the cheaper copy follow.
+2. What each semantic colour is for, where the library's description and the guidelines don't say.
+   - **Tell them first:** a meaning works when it says where the colour may and may not go; "the primary colour" tells Claude nothing a name doesn't.
+3. A value the library doesn't name (hardcoded): what it is.
 
 **Stated, not asked:**
-- Figma is read by link through Figma's server, outline first, only what's needed (T1). A read that fails or returns too much: outline first and read one part. If Figma's plugin isn't signed in, give the setup page's how (the setup page) and wait.
-- If Claude Code asks before a Figma read tool runs, say then which to choose; the scaffold's allow rules should spare it (T17, T21, to verify in a run). Don't say it before it happens.
-- Each value change is shown and written after their yes, logged `(approved)`.
+- The decision page, `decisions/YYYY-MM-DD-source-of-truth.md`, in the pattern's decision format (frontmatter `type: decision`, `status: verified` once they say yes, `date`, `decided_by` per row; a table: kind, source, who decided), with two rows you write without asking: rules and their reasons, "this brain"; flows, "not decided yet". `DESIGN.md`'s `source_of_truth:` short form points to it. Show it before writing; write after their yes.
+- `DESIGN.md`'s values as semantic tokens referring to primitives where the read shows the link; where a read returns a resolved value, not the alias (T32), `[ASK]`, or, if they'd rather, they export the library's variables as JSON and drop the file into `inbox/` (T33). Each meaning only from the library's description or the guidelines; otherwise `[ASK: where may this colour be used?]`.
+- Where guidelines and the library disagree on a value, the named source wins; the other goes in the timeline, and the difference in `log.md` with both sources. Where the decision doesn't settle it (a kind recorded as code), ask.
+- Figma is read by link through Figma's server, outline first, only what's needed (T1); saved to `sources/figma/YYYY-MM-DD-<what>.md` before it's cited. If Figma's plugin isn't signed in, give the setup page's how and wait.
+- If Claude Code asks before a Figma read tool runs, say then which to choose (T17, T21, to verify in a run). Don't say it before it happens.
+- Each change shown and written after their yes, logged `(approved)`.
 
-**Don't:** choose a version for them ("you choose": ask what's shipped today), or guess a value.
+**Check:** the decision page and `DESIGN.md` written and footnoted; reads saved before they're cited; differences logged.
+
+**Stay on this step if:** a kind has no source or no one named (must-have 4); an `[ASK]` is left in the front matter or a meaning (must-have 2); they haven't opened both files.
+
+**Don't:** suggest a source or a person for any kind ("you choose": ask who changes it today); write a meaning they didn't give or the material doesn't state; guess a value.
 
 **Review:** none.
 
@@ -128,7 +130,7 @@ Say nothing about the set-up before Step 1 (#116): the scaffold is in place, and
 
 **Stated, not asked:**
 - The work session: a second conversation in this folder; give the how for their surface once, right after "I'll show you how to open" (the mentor skill's "Where you run"). It starts empty, so no `/clear` this time. It stays open for Lesson 2.
-- In the work session, Claude follows the folder's rules: reads the frame, builds one self-contained page in `work/other/` (the frame rebuilt, the section from the component pages and their saved structure, styles from `DESIGN.md`, the section's interactions working with placeholder data), checks it, opens it (in the app it gives the path for the learner to click into the Browser pane; in the terminal `open` on a Mac, `start ""` on Windows: T26, `SPEC.md`'s "Opening a file"), and reports what didn't match, how the rebuild differs from the frame where it knows, and the stand-in font.
+- In the work session, Claude follows the folder's rules: reads the frame, builds one self-contained page in `work/other/` (the frame rebuilt, the section from the component pages and their saved structure, styles from `DESIGN.md` declared once as CSS variables and used by `var()`, the section's interactions working with placeholder data, text only from the frame or the designer, `[copy: …]` otherwise), checks it (values, variants, and every visible string; the brain's words shown as text listed, never changed), opens it (in the app it gives the path for the learner to click into the Browser pane; in the terminal `open` on a Mac, `start ""` on Windows: T26, `SPEC.md`'s "Opening a file"), and reports what didn't match, how the rebuild differs from the frame where it knows, and the stand-in font.
 - If Claude Code asks before a Figma read tool runs there, the scaffold's allow rules should spare it (T17, to verify in a run); a read that fails or a seat out of reads (T22): Claude there says so; they can try later or describe the frame in words. Never hold them over it; note it for the authors.
 - If they say it surprised them or doesn't look right: say Lesson 2 is where a correction goes in so it lasts.
 

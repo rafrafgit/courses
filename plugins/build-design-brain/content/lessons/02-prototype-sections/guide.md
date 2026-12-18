@@ -12,9 +12,9 @@ The learner arrives with two sections in mind (Lesson 1's "Next"). Help less tha
 
 **Decisions** (the learner's; ask only for the parts they left out, one at a time, never propose):
 - The job and its name: what it produces (the name asked after the lesson's ask, if they didn't give one).
-  - **Tell them first** (in the lesson text): a command is a file Claude reads on `/` and its name, or from plain words (T10).
+  - **Tell them first** (in the lesson text): a skill is a file Claude reads on `/` and its name, or from plain words (T10).
 - What a section must get right, checkably.
-  - **Tell them first** (in the lesson text): beyond what the command already does; "on-brand" fits anything.
+  - **Tell them first** (in the lesson text): beyond what the skill already does; "on-brand" fits anything.
 - What it needs beyond the frame's link and a line about the section (those are always required): anything else they always give, or nothing.
 - What it brings back instead of deciding.
   - **Tell them first** (when you ask it): with nothing to go on, Claude still builds, and its guess looks like a design decision; so say what it should bring back to you instead, such as a choice their rules don't settle.
@@ -26,7 +26,7 @@ The learner arrives with two sections in mind (Lesson 1's "Next"). Help less tha
 - At least one must-get-right that someone could check on the prototype, beyond what the fixed instructions do.
 
 **Stay on this step if:**
-- Nothing they named can be checked, or they named only what the command already does (must-have 1): ask "What would you look for on the prototype before keeping it?" once more, then accept their answer.
+- Nothing they named can be checked, or they named only what the skill already does (must-have 1): ask "What would you look for on the prototype before keeping it?" once more, then accept their answer.
 
 **Stated, not asked:** the fixed instructions, written as they are:
 - read `CLAUDE.md`'s rules, `index.md`, `DESIGN.md` and the component pages; read the frame by link, saved to `sources/figma/`;
@@ -53,7 +53,7 @@ The file is written at Claude Code's prompt (T8): when it's on screen, say to al
 **Check:** none.
 
 **Stated, not asked:**
-- The command isn't found in the work session: `/reload-skills` (T10); note it for the authors.
+- The skill isn't found in the work session: `/reload-skills` (T10); note it for the authors.
 - A read fails or the seat is out of reads (T22): Claude there says so and saves what it has; they run again later, or describe the section in words; never hold them. The page doesn't open: Claude there gives its path; they open it by asking (T13).
 - Nothing to change: they run the second section; if that's right too, Step 3's correction is one more thing a section must get right, which they say, with its reach, like any rule (Step 3). Step 4 then runs on a third frame, or the first again.
 
@@ -69,22 +69,22 @@ The file is written at Claude Code's prompt (T8): when it's on screen, say to al
 - The rule, in their words.
   - **Tell them first** (in the lesson text): a rule works only if you could check a section against it.
 - Its reach.
-  - **Tell them first** (in the lesson text): a component fact on its page; a system rule in `DESIGN.md`; a rule for this kind of section in the command.
+  - **Tell them first** (in the lesson text): a fact about one component on its page; a rule for the whole system in `DESIGN.md`; a rule for this kind of section in the skill; a rule for all design work in `CLAUDE.md`'s **Rules added from corrections**.
 
 **After:** once the rule is filed.
 
 **Check:**
-- The rule in the file the reach says: the command's **Corrections**; `DESIGN.md`; a component page (shown and approved first, since it's verified); or, for all work, `CLAUDE.md`'s **Rules added from corrections**.
+- The rule in the file the reach says: the skill's **Corrections**; `DESIGN.md`; a component page (shown and approved first, since it's verified); or, for all work, `CLAUDE.md`'s **Rules added from corrections**.
 - Its `log.md` line, with the rule quoted; committed where git is installed.
 
 **Stay on this step if:**
 - The rule can't be checked against a section (must-have 2): ask "How would you spot it on the prototype?" once, then accept their answer.
 
-**Stated, not asked:** filing in the file their reach names (the command's **Corrections**, `DESIGN.md`, a component page, `CLAUDE.md`'s **Rules added from corrections**), logged; a change to `DESIGN.md`, a verified page or `CLAUDE.md` shown and written after their yes.
+**Stated, not asked:** a value or variant wrong in the library itself isn't the correction: log it `YYYY-MM-DD | finding → <owner the source-of-truth decision names>: "<what's wrong>"`, change nothing in the brain, and ask which other thing they'd correct (or, if nothing else, the "nothing was wrong" path). Filing in the file their reach names (the skill's **Corrections**, `DESIGN.md`, a component page, `CLAUDE.md`'s **Rules added from corrections**), logged; a change to `DESIGN.md`, a verified page or `CLAUDE.md` shown and written after their yes.
 
 **Don't:** choose the reach for them, or reword the rule.
 
-**Review:** every must-have (mentor skill, `review.md`), after this step's check passes. If it says "Not yet" on the command, they change it, and Step 2's run isn't redone. Move on only on "Passed".
+**Review:** every must-have (mentor skill, `review.md`), after this step's check passes. If it says "Not yet" on the skill, they change it, and Step 2's run isn't redone. Move on only on "Passed".
 
 ## Step 4 — Run it again
 
@@ -102,4 +102,4 @@ The file is written at Claude Code's prompt (T8): when it's on screen, say to al
 
 **Don't:** judge the prototype or the copy, or offer the copy again.
 
-**Review:** done at Step 3. The lesson passes when the review has passed, the learner has said whether the rule held, and the offer is answered. This is the course's last lesson (no final task, P9): show the course's "You can now" and "After the course".
+**Review:** done at Step 3. The lesson passes when the review has passed, the learner has said whether the rule held, and the offer is answered. Then show "You can now". The free lessons end here (#131): for a learner in the program, show "Next" and go on to the final task; for a learner without it, show the course's "After the free lessons" (`course.md`) instead of "Next".

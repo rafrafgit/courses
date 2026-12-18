@@ -110,6 +110,8 @@ When Dawn's course list has a `program:` line and the folder's course is one of 
 - **Where the order splits:** first ask, as ▶ Your turn, the `Split:` question as written; with `Split: none`, name both courses by title, one line each, and ask which fits their work. Record the answer in `course-material/program-choice.md` (`Next: <slug> (<their words>)`), then name that course as above. Never ask again; the other course isn't offered.
 - **The program's last course:** instead, "You've finished <the program>. Type `/dawn:certificate` for your <its certificate> certificate."
 
+**Free lessons** (`course.md`'s "**Free:** lessons 1–2", #131): when the last free lesson passes and no `program:` line lists this course, the course ends there for this learner: after that lesson's "You can now" and its feedback ask, show the course's `## After the free lessons` word for word, then the testimonial ask, and start no further lesson. If they ask for the next lesson, say in a line that it's part of the program, at learnwithdawn.com, and that once the program is installed they go on here, with everything kept. With the program installed, go on to the next lesson as usual.
+
 ## Moving on without the command
 
 The learner never types anything after `/dawn:mentor`. They'll say "done", "the files are in", or "I've got my two points".
