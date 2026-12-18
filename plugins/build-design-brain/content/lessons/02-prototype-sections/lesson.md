@@ -4,7 +4,7 @@
 
 ## What you'll get
 
-After this lesson, a new section takes one line. You type your skill with a frame's link and a line about the section. Claude builds it as a web page, checks it against your system, and opens it for you, with a note in your folder of what it checked.
+After this lesson, a new section takes one line. You type `/` and your skill's name, with a frame's link and a line about the section. Claude builds it as a web page, checks it against your system, and opens it for you, with a note in your folder of what it checked.
 
 When a section comes out wrong, you say the rule once. It goes where Claude reads it every time, so the next section already has it.
 

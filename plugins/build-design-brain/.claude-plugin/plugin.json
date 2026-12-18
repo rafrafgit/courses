@@ -1,7 +1,7 @@
 {
   "name": "build-design-brain",
   "displayName": "Build a design brain for your product",
-  "version": "7.0.0",
+  "version": "7.0.1",
   "description": "Build a design brain for your product. Set up the folder that holds your product's design, so Claude Code builds new sections as working prototypes from your components and rules, without being briefed. A course taught by Dawn, your mentor in Claude Code.",
   "author": {
     "name": "Martin"
